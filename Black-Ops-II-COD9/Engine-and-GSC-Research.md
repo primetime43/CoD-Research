@@ -133,3 +133,12 @@ The decompiled Zombies mystery-box script provides a concrete example. It regist
 ### Additional asset leads
 
 EternalHabit's index identifies multiplayer and Zombies references for engine methods, script inventories, effects, models, weapons, DVars, and sound names. Sign-in is required to see the individual links. Their availability and contents still need to be checked. [GSC Resources](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/916615-gsc-resources.html)
+
+### UI map and game-type string tables
+
+A 2015 community example documents which assets the UI lookup uses for maps and modes. It selects `mp/` for multiplayer and `zm/` for Zombies, then passes the returned value through `UI_SafeTranslateString`. The column numbers below describe the published example. [Map and game-type lookup discussion](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/830550-cproper-way-getting-mapname-gametype.html)
+
+| Display value | Assets | Lookup | Result column |
+| --- | --- | --- | --- |
+| Map name | `mp/mapsTable.csv`, `zm/mapsTable.csv` | Match `ui_mapname` in column 0 | 3 |
+| Game-type name | `mp/gametypesTable.csv`, `zm/gametypesTable.csv` | Match `"0"` in column 0 and `ui_gametype` in column 1 | 2 |

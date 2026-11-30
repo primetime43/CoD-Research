@@ -13,6 +13,19 @@ TheModedHacker's June 2014 NextGenUpdate post lists multiplayer and Zombies map 
 | Origins | `zm_tomb` |
 | TranZit | `zm_transit` |
 
+### Zombies model identifiers
+
+The same 1.18 thread credits Kizza09 with a model inventory for four Zombies maps. These examples retain the spellings in that post. The inventory records models under each map and leaves placement and sharing between maps unspecified. [Zombies model inventory](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/740556-bo2118-dvars-zombies-map-names-mp-maps-names.html)
+
+| Map | Examples |
+| --- | --- |
+| Buried | `p6_zm_bu_saloon_door`, `p6_zm_bu_guillotine`, `p6_zm_bu_gallows`, `p6_zm_bu_hedge_gate`, `p6_zm_vending_vultureaid`, `c_zom_buried_sloth_fb` |
+| Die Rise | `p6_zm_hr_elevator_indicator`, `p6_anim_zm_hr_elevator_freigt`, `p6_anim_zm_hr_elevator_common`, `p6_zm_hr_lion_statue`, `p6_anim_zm_buildable_tramplesteam`, `c_zom_leaper_body` |
+| Mob of the Dead | `p6_anim_zm_al_magic_box`, `veh_t6_dlc_zombie_plane_whole`, `p6_zm_al_gondola`, `p6_zm_al_electric_chair`, `p6_zm_vending_electric_cherry_on`, `p6_zm_al_skull_afterlife` |
+| TranZit | `p6_zm_bank_vault_floor_hatch`, `p6_zm_door_security_depot`, `veh_t6_civ_bus_zombie`, `p6_anim_zm_bus_driver`, `zombie_vending_tombstone_on`, `c_zom_screecher_fb` |
+
+Mob of the Dead has its own mystery-box model in the inventory. The three other entries list `p6_anim_zm_magic_box` and `p6_anim_zm_magic_box_fake`. The decompiled Electric Cherry script also confirms the Mob of the Dead vending model and shows a separate `p6_zm_vending_electric_cherry_off` model used before power comes on. [T6 Electric Cherry script](https://github.com/plutoniummod/t6-scripts/blob/main/ZM/Core/maps/mp/zombies/_zm_perk_electric_cherry.gsc)
+
 ### Shared maps and mode presets
 
 The Plutonium Zombies configuration pairs map IDs with game-settings files. It uses `zm_transit` for TranZit, Farm, Town, and Bus Depot. The map ID alone leaves the exact game mode and starting area ambiguous. The same configuration lists `zm_transit_dr` separately for Diner Turned. These filenames come from the Plutonium examples. [Zombies server configuration](https://github.com/xerxes-at/T6ServerConfigs/blob/master/localappdata/Plutonium/storage/t6/dedicated_zm.cfg)
