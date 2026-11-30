@@ -1,0 +1,1193 @@
+# PS3 Multiplayer Weapon Identifiers
+
+seb5594's PS3 collection assigns 1,166 names explicit decimal values in its C# `WeaponIndexes` enum. This transcription preserves the enum's spelling, order, values, and gaps. The associated example resolves each enum name through `BG_GetWeaponIndexForName` when it needs an engine index. The values in the table identify entries in the published enum. The post gives no executable hash for validating runtime index assignments. [MW2 Address & Script Collection, post #1](https://nextgenupdate.com/forums/modern-warfare-2-mods-patches-tutorials/736285-mw2-address-script-collection-1.html#post5827250)
+
+## Camo identifiers
+
+The companion `Weapon_Camos` enum assigns these values by declaration order. The names below follow the source spelling.
+
+| Decimal value | Camo |
+| --- | --- |
+| 0 | `None` |
+| 1 | `Woodland` |
+| 2 | `Digital` |
+| 3 | `Desert` |
+| 4 | `Arctic` |
+| 5 | `Urban` |
+| 6 | `Red_Tiger` |
+| 7 | `Blue_Tiger` |
+| 8 | `Fall` |
+
+## WeaponIndexes
+
+The catalog includes weapons, attachment combinations, and names associated with equipment and scripted support. The first and last assigned values are 1 and 1193.
+
+```text
+  ID  Identifier
+   1  defaultweapon_mp
+   2  riotshield_mp
+   3  beretta_mp
+   4  beretta_akimbo_mp
+   5  beretta_fmj_mp
+   6  beretta_silencer_mp
+   7  beretta_tactical_mp
+   8  beretta_xmags_mp
+   9  beretta_akimbo_fmj_mp
+  10  beretta_akimbo_silencer_mp
+  11  beretta_akimbo_xmags_mp
+  12  beretta_fmj_silencer_mp
+  13  beretta_fmj_tactical_mp
+  14  beretta_fmj_xmags_mp
+  15  beretta_silencer_tactical_mp
+  16  beretta_silencer_xmags_mp
+  17  beretta_tactical_xmags_mp
+  18  usp_mp
+  19  usp_akimbo_mp
+  20  usp_fmj_mp
+  21  usp_silencer_mp
+  22  usp_tactical_mp
+  23  usp_xmags_mp
+  24  usp_akimbo_fmj_mp
+  25  usp_akimbo_silencer_mp
+  26  usp_akimbo_xmags_mp
+  27  usp_fmj_silencer_mp
+  28  usp_fmj_tactical_mp
+  29  usp_fmj_xmags_mp
+  30  usp_silencer_tactical_mp
+  31  usp_silencer_xmags_mp
+  32  usp_tactical_xmags_mp
+  33  deserteagle_mp
+  34  deserteagle_akimbo_mp
+  35  deserteagle_fmj_mp
+  36  deserteagle_tactical_mp
+  37  deserteagle_akimbo_fmj_mp
+  38  deserteagle_fmj_tactical_mp
+  39  coltanaconda_mp
+  40  coltanaconda_akimbo_mp
+  41  coltanaconda_fmj_mp
+  42  coltanaconda_tactical_mp
+  43  coltanaconda_akimbo_fmj_mp
+  44  coltanaconda_fmj_tactical_mp
+  45  deserteaglegold_mp
+  46  glock_mp
+  47  glock_akimbo_mp
+  48  glock_eotech_mp
+  49  glock_fmj_mp
+  50  glock_reflex_mp
+  51  glock_silencer_mp
+  52  glock_xmags_mp
+  53  glock_akimbo_fmj_mp
+  54  glock_akimbo_silencer_mp
+  55  glock_akimbo_xmags_mp
+  56  glock_eotech_fmj_mp
+  57  glock_eotech_silencer_mp
+  58  glock_eotech_xmags_mp
+  59  glock_fmj_reflex_mp
+  60  glock_fmj_silencer_mp
+  61  glock_fmj_xmags_mp
+  62  glock_reflex_silencer_mp
+  63  glock_reflex_xmags_mp
+  64  glock_silencer_xmags_mp
+  65  beretta393_mp
+  66  beretta393_akimbo_mp
+  67  beretta393_eotech_mp
+  68  beretta393_fmj_mp
+  69  beretta393_reflex_mp
+  70  beretta393_silencer_mp
+  71  beretta393_xmags_mp
+  72  beretta393_akimbo_fmj_mp
+  73  beretta393_akimbo_silencer_mp
+  74  beretta393_akimbo_xmags_mp
+  75  beretta393_eotech_fmj_mp
+  76  beretta393_eotech_silencer_mp
+  77  beretta393_eotech_xmags_mp
+  78  beretta393_fmj_reflex_mp
+  79  beretta393_fmj_silencer_mp
+  80  beretta393_fmj_xmags_mp
+  81  beretta393_reflex_silencer_mp
+  82  beretta393_reflex_xmags_mp
+  83  beretta393_silencer_xmags_mp
+  84  pp2000_mp
+  85  pp2000_akimbo_mp
+  86  pp2000_eotech_mp
+  87  pp2000_fmj_mp
+  88  pp2000_reflex_mp
+  89  pp2000_silencer_mp
+  90  pp2000_xmags_mp
+  91  pp2000_akimbo_fmj_mp
+  92  pp2000_akimbo_silencer_mp
+  93  pp2000_akimbo_xmags_mp
+  94  pp2000_eotech_fmj_mp
+  95  pp2000_eotech_silencer_mp
+  96  pp2000_eotech_xmags_mp
+  97  pp2000_fmj_reflex_mp
+  98  pp2000_fmj_silencer_mp
+  99  pp2000_fmj_xmags_mp
+ 100  pp2000_reflex_silencer_mp
+ 101  pp2000_reflex_xmags_mp
+ 102  pp2000_silencer_xmags_mp
+ 103  tmp_mp
+ 104  tmp_akimbo_mp
+ 105  tmp_eotech_mp
+ 106  tmp_fmj_mp
+ 107  tmp_reflex_mp
+ 108  tmp_silencer_mp
+ 109  tmp_xmags_mp
+ 110  tmp_akimbo_fmj_mp
+ 111  tmp_akimbo_silencer_mp
+ 112  tmp_akimbo_xmags_mp
+ 113  tmp_eotech_fmj_mp
+ 114  tmp_eotech_silencer_mp
+ 115  tmp_eotech_xmags_mp
+ 116  tmp_fmj_reflex_mp
+ 117  tmp_fmj_silencer_mp
+ 118  tmp_fmj_xmags_mp
+ 119  tmp_reflex_silencer_mp
+ 120  tmp_reflex_xmags_mp
+ 121  tmp_silencer_xmags_mp
+ 122  mp5k_mp
+ 123  mp5k_acog_mp
+ 124  mp5k_akimbo_mp
+ 125  mp5k_eotech_mp
+ 126  mp5k_fmj_mp
+ 127  mp5k_reflex_mp
+ 128  mp5k_rof_mp
+ 129  mp5k_silencer_mp
+ 130  mp5k_thermal_mp
+ 131  mp5k_xmags_mp
+ 132  mp5k_acog_fmj_mp
+ 133  mp5k_acog_rof_mp
+ 134  mp5k_acog_silencer_mp
+ 135  mp5k_acog_xmags_mp
+ 136  mp5k_akimbo_fmj_mp
+ 137  mp5k_akimbo_rof_mp
+ 138  mp5k_akimbo_silencer_mp
+ 139  mp5k_akimbo_xmags_mp
+ 140  mp5k_eotech_fmj_mp
+ 141  mp5k_eotech_rof_mp
+ 142  mp5k_eotech_silencer_mp
+ 143  mp5k_eotech_xmags_mp
+ 144  mp5k_fmj_reflex_mp
+ 145  mp5k_fmj_rof_mp
+ 146  mp5k_fmj_silencer_mp
+ 147  mp5k_fmj_thermal_mp
+ 148  mp5k_fmj_xmags_mp
+ 149  mp5k_reflex_rof_mp
+ 150  mp5k_reflex_silencer_mp
+ 151  mp5k_reflex_xmags_mp
+ 152  mp5k_rof_silencer_mp
+ 153  mp5k_rof_thermal_mp
+ 154  mp5k_rof_xmags_mp
+ 155  mp5k_silencer_thermal_mp
+ 156  mp5k_silencer_xmags_mp
+ 157  mp5k_thermal_xmags_mp
+ 158  uzi_mp
+ 159  uzi_acog_mp
+ 160  uzi_akimbo_mp
+ 161  uzi_eotech_mp
+ 162  uzi_fmj_mp
+ 163  uzi_reflex_mp
+ 164  uzi_rof_mp
+ 165  uzi_silencer_mp
+ 166  uzi_thermal_mp
+ 167  uzi_xmags_mp
+ 168  uzi_acog_fmj_mp
+ 169  uzi_acog_rof_mp
+ 170  uzi_acog_silencer_mp
+ 171  uzi_acog_xmags_mp
+ 172  uzi_akimbo_fmj_mp
+ 173  uzi_akimbo_rof_mp
+ 174  uzi_akimbo_silencer_mp
+ 175  uzi_akimbo_xmags_mp
+ 176  uzi_eotech_fmj_mp
+ 177  uzi_eotech_rof_mp
+ 178  uzi_eotech_silencer_mp
+ 179  uzi_eotech_xmags_mp
+ 180  uzi_fmj_reflex_mp
+ 181  uzi_fmj_rof_mp
+ 182  uzi_fmj_silencer_mp
+ 183  uzi_fmj_thermal_mp
+ 184  uzi_fmj_xmags_mp
+ 185  uzi_reflex_rof_mp
+ 186  uzi_reflex_silencer_mp
+ 187  uzi_reflex_xmags_mp
+ 188  uzi_rof_silencer_mp
+ 189  uzi_rof_thermal_mp
+ 190  uzi_rof_xmags_mp
+ 191  uzi_silencer_thermal_mp
+ 192  uzi_silencer_xmags_mp
+ 193  uzi_thermal_xmags_mp
+ 194  p90_mp
+ 195  p90_acog_mp
+ 196  p90_akimbo_mp
+ 197  p90_eotech_mp
+ 198  p90_fmj_mp
+ 199  p90_reflex_mp
+ 200  p90_rof_mp
+ 201  p90_silencer_mp
+ 202  p90_thermal_mp
+ 203  p90_xmags_mp
+ 204  p90_acog_fmj_mp
+ 205  p90_acog_rof_mp
+ 206  p90_acog_silencer_mp
+ 207  p90_acog_xmags_mp
+ 208  p90_akimbo_fmj_mp
+ 209  p90_akimbo_rof_mp
+ 210  p90_akimbo_silencer_mp
+ 211  p90_akimbo_xmags_mp
+ 212  p90_eotech_fmj_mp
+ 213  p90_eotech_rof_mp
+ 214  p90_eotech_silencer_mp
+ 215  p90_eotech_xmags_mp
+ 216  p90_fmj_reflex_mp
+ 217  p90_fmj_rof_mp
+ 218  p90_fmj_silencer_mp
+ 219  p90_fmj_thermal_mp
+ 220  p90_fmj_xmags_mp
+ 221  p90_reflex_rof_mp
+ 222  p90_reflex_silencer_mp
+ 223  p90_reflex_xmags_mp
+ 224  p90_rof_silencer_mp
+ 225  p90_rof_thermal_mp
+ 226  p90_rof_xmags_mp
+ 227  p90_silencer_thermal_mp
+ 228  p90_silencer_xmags_mp
+ 229  p90_thermal_xmags_mp
+ 230  kriss_mp
+ 231  kriss_acog_mp
+ 232  kriss_akimbo_mp
+ 233  kriss_eotech_mp
+ 234  kriss_fmj_mp
+ 235  kriss_reflex_mp
+ 236  kriss_rof_mp
+ 237  kriss_silencer_mp
+ 238  kriss_thermal_mp
+ 239  kriss_xmags_mp
+ 240  kriss_acog_fmj_mp
+ 241  kriss_acog_rof_mp
+ 242  kriss_acog_silencer_mp
+ 243  kriss_acog_xmags_mp
+ 244  kriss_akimbo_fmj_mp
+ 245  kriss_akimbo_rof_mp
+ 246  kriss_akimbo_silencer_mp
+ 247  kriss_akimbo_xmags_mp
+ 248  kriss_eotech_fmj_mp
+ 249  kriss_eotech_rof_mp
+ 250  kriss_eotech_silencer_mp
+ 251  kriss_eotech_xmags_mp
+ 252  kriss_fmj_reflex_mp
+ 253  kriss_fmj_rof_mp
+ 254  kriss_fmj_silencer_mp
+ 255  kriss_fmj_thermal_mp
+ 256  kriss_fmj_xmags_mp
+ 257  kriss_reflex_rof_mp
+ 258  kriss_reflex_silencer_mp
+ 259  kriss_reflex_xmags_mp
+ 260  kriss_rof_silencer_mp
+ 261  kriss_rof_thermal_mp
+ 262  kriss_rof_xmags_mp
+ 263  kriss_silencer_thermal_mp
+ 264  kriss_silencer_xmags_mp
+ 265  kriss_thermal_xmags_mp
+ 266  ump45_mp
+ 267  ump45_acog_mp
+ 268  ump45_akimbo_mp
+ 269  ump45_eotech_mp
+ 270  ump45_fmj_mp
+ 271  ump45_reflex_mp
+ 272  ump45_rof_mp
+ 273  ump45_silencer_mp
+ 274  ump45_thermal_mp
+ 275  ump45_xmags_mp
+ 276  ump45_acog_fmj_mp
+ 277  ump45_acog_rof_mp
+ 278  ump45_acog_silencer_mp
+ 279  ump45_acog_xmags_mp
+ 280  ump45_akimbo_fmj_mp
+ 281  ump45_akimbo_rof_mp
+ 282  ump45_akimbo_silencer_mp
+ 283  ump45_akimbo_xmags_mp
+ 284  ump45_eotech_fmj_mp
+ 285  ump45_eotech_rof_mp
+ 286  ump45_eotech_silencer_mp
+ 287  ump45_eotech_xmags_mp
+ 288  ump45_fmj_reflex_mp
+ 289  ump45_fmj_rof_mp
+ 290  ump45_fmj_silencer_mp
+ 291  ump45_fmj_thermal_mp
+ 292  ump45_fmj_xmags_mp
+ 293  ump45_reflex_rof_mp
+ 294  ump45_reflex_silencer_mp
+ 295  ump45_reflex_xmags_mp
+ 296  ump45_rof_silencer_mp
+ 297  ump45_rof_thermal_mp
+ 298  ump45_rof_xmags_mp
+ 299  ump45_silencer_thermal_mp
+ 300  ump45_silencer_xmags_mp
+ 301  ump45_thermal_xmags_mp
+ 302  ak47_mp
+ 303  ak47_acog_mp
+ 304  ak47_eotech_mp
+ 305  ak47_fmj_mp
+ 306  ak47_gl_mp
+ 307  gl_ak47_mp
+ 308  ak47_heartbeat_mp
+ 309  ak47_reflex_mp
+ 310  ak47_shotgun_mp
+ 311  ak47_shotgun_attach_mp
+ 312  ak47_silencer_mp
+ 313  ak47_thermal_mp
+ 314  ak47_xmags_mp
+ 315  ak47_acog_fmj_mp
+ 316  ak47_acog_gl_mp
+ 317  ak47_acog_heartbeat_mp
+ 318  ak47_acog_shotgun_mp
+ 319  ak47_acog_silencer_mp
+ 320  ak47_acog_xmags_mp
+ 321  ak47_eotech_fmj_mp
+ 322  ak47_eotech_gl_mp
+ 323  ak47_eotech_heartbeat_mp
+ 324  ak47_eotech_shotgun_mp
+ 325  ak47_eotech_silencer_mp
+ 326  ak47_eotech_xmags_mp
+ 327  ak47_fmj_gl_mp
+ 328  ak47_fmj_heartbeat_mp
+ 329  ak47_fmj_reflex_mp
+ 330  ak47_fmj_shotgun_mp
+ 331  ak47_fmj_silencer_mp
+ 332  ak47_fmj_thermal_mp
+ 333  ak47_fmj_xmags_mp
+ 334  ak47_gl_heartbeat_mp
+ 335  ak47_gl_reflex_mp
+ 336  ak47_gl_silencer_mp
+ 337  ak47_gl_thermal_mp
+ 338  ak47_gl_xmags_mp
+ 339  ak47_heartbeat_reflex_mp
+ 340  ak47_heartbeat_shotgun_mp
+ 341  ak47_heartbeat_silencer_mp
+ 342  ak47_heartbeat_thermal_mp
+ 343  ak47_heartbeat_xmags_mp
+ 344  ak47_reflex_shotgun_mp
+ 345  ak47_reflex_silencer_mp
+ 346  ak47_reflex_xmags_mp
+ 347  ak47_shotgun_silencer_mp
+ 348  ak47_shotgun_thermal_mp
+ 349  ak47_shotgun_xmags_mp
+ 350  ak47_silencer_thermal_mp
+ 351  ak47_silencer_xmags_mp
+ 352  ak47_thermal_xmags_mp
+ 353  m16_mp
+ 354  m16_acog_mp
+ 355  m16_eotech_mp
+ 356  m16_fmj_mp
+ 357  m16_gl_mp
+ 358  gl_m16_mp
+ 359  m16_heartbeat_mp
+ 360  m16_reflex_mp
+ 361  m16_shotgun_mp
+ 362  m16_shotgun_attach_mp
+ 363  m16_silencer_mp
+ 364  m16_thermal_mp
+ 365  m16_xmags_mp
+ 366  m16_acog_fmj_mp
+ 367  m16_acog_gl_mp
+ 368  m16_acog_heartbeat_mp
+ 369  m16_acog_shotgun_mp
+ 370  m16_acog_silencer_mp
+ 371  m16_acog_xmags_mp
+ 372  m16_eotech_fmj_mp
+ 373  m16_eotech_gl_mp
+ 374  m16_eotech_heartbeat_mp
+ 375  m16_eotech_shotgun_mp
+ 376  m16_eotech_silencer_mp
+ 377  m16_eotech_xmags_mp
+ 378  m16_fmj_gl_mp
+ 379  m16_fmj_heartbeat_mp
+ 380  m16_fmj_reflex_mp
+ 381  m16_fmj_shotgun_mp
+ 382  m16_fmj_silencer_mp
+ 404  m4_mp
+ 405  m4_acog_mp
+ 406  m4_eotech_mp
+ 407  m4_fmj_mp
+ 408  m4_gl_mp
+ 409  gl_m4_mp
+ 410  m4_heartbeat_mp
+ 411  m4_reflex_mp
+ 412  m4_shotgun_mp
+ 413  m4_shotgun_attach_mp
+ 414  m4_silencer_mp
+ 415  m4_thermal_mp
+ 416  m4_xmags_mp
+ 417  m4_acog_fmj_mp
+ 418  m4_acog_gl_mp
+ 419  m4_acog_heartbeat_mp
+ 420  m4_acog_shotgun_mp
+ 421  m4_acog_silencer_mp
+ 422  m4_acog_xmags_mp
+ 423  m4_eotech_fmj_mp
+ 424  m4_eotech_gl_mp
+ 425  m4_eotech_heartbeat_mp
+ 426  m4_eotech_shotgun_mp
+ 427  m4_eotech_silencer_mp
+ 428  m4_eotech_xmags_mp
+ 429  m4_fmj_gl_mp
+ 430  m4_fmj_heartbeat_mp
+ 431  m4_fmj_reflex_mp
+ 432  m4_fmj_shotgun_mp
+ 433  m4_fmj_silencer_mp
+ 434  m4_fmj_thermal_mp
+ 435  m4_fmj_xmags_mp
+ 436  m4_gl_heartbeat_mp
+ 437  m4_gl_reflex_mp
+ 438  m4_gl_silencer_mp
+ 439  m4_gl_thermal_mp
+ 440  m4_gl_xmags_mp
+ 441  m4_heartbeat_reflex_mp
+ 442  m4_heartbeat_shotgun_mp
+ 443  m4_heartbeat_silencer_mp
+ 444  m4_heartbeat_thermal_mp
+ 445  m4_heartbeat_xmags_mp
+ 446  m4_reflex_shotgun_mp
+ 447  m4_reflex_silencer_mp
+ 448  m4_reflex_xmags_mp
+ 449  m4_shotgun_silencer_mp
+ 450  m4_shotgun_thermal_mp
+ 451  m4_shotgun_xmags_mp
+ 452  m4_silencer_thermal_mp
+ 453  m4_silencer_xmags_mp
+ 454  m4_thermal_xmags_mp
+ 455  fn2000_mp
+ 456  fn2000_acog_mp
+ 457  fn2000_eotech_mp
+ 458  fn2000_fmj_mp
+ 459  fn2000_gl_mp
+ 460  gl_fn2000_mp
+ 461  fn2000_heartbeat_mp
+ 462  fn2000_reflex_mp
+ 463  fn2000_shotgun_mp
+ 464  fn2000_shotgun_attach_mp
+ 465  fn2000_silencer_mp
+ 466  fn2000_thermal_mp
+ 467  fn2000_xmags_mp
+ 468  fn2000_acog_fmj_mp
+ 469  fn2000_acog_gl_mp
+ 470  fn2000_acog_heartbeat_mp
+ 471  fn2000_acog_shotgun_mp
+ 472  fn2000_acog_silencer_mp
+ 473  fn2000_acog_xmags_mp
+ 474  fn2000_eotech_fmj_mp
+ 475  fn2000_eotech_gl_mp
+ 476  fn2000_eotech_heartbeat_mp
+ 477  fn2000_eotech_shotgun_mp
+ 478  fn2000_eotech_silencer_mp
+ 479  fn2000_eotech_xmags_mp
+ 480  fn2000_fmj_gl_mp
+ 481  fn2000_fmj_heartbeat_mp
+ 482  fn2000_fmj_reflex_mp
+ 483  fn2000_fmj_shotgun_mp
+ 484  fn2000_fmj_silencer_mp
+ 485  fn2000_fmj_thermal_mp
+ 486  fn2000_fmj_xmags_mp
+ 487  fn2000_gl_heartbeat_mp
+ 488  fn2000_gl_reflex_mp
+ 489  fn2000_gl_silencer_mp
+ 490  fn2000_gl_thermal_mp
+ 491  fn2000_gl_xmags_mp
+ 492  fn2000_heartbeat_reflex_mp
+ 493  fn2000_heartbeat_shotgun_mp
+ 494  fn2000_heartbeat_silencer_mp
+ 495  fn2000_heartbeat_thermal_mp
+ 496  fn2000_heartbeat_xmags_mp
+ 497  fn2000_reflex_shotgun_mp
+ 498  fn2000_reflex_silencer_mp
+ 499  fn2000_reflex_xmags_mp
+ 500  fn2000_shotgun_silencer_mp
+ 501  fn2000_shotgun_thermal_mp
+ 502  fn2000_shotgun_xmags_mp
+ 503  fn2000_silencer_thermal_mp
+ 504  fn2000_silencer_xmags_mp
+ 505  fn2000_thermal_xmags_mp
+ 506  masada_mp
+ 507  masada_acog_mp
+ 508  masada_eotech_mp
+ 509  masada_fmj_mp
+ 510  masada_gl_mp
+ 511  gl_masada_mp
+ 512  masada_heartbeat_mp
+ 513  masada_reflex_mp
+ 514  masada_shotgun_mp
+ 515  masada_shotgun_attach_mp
+ 516  masada_silencer_mp
+ 517  masada_thermal_mp
+ 518  masada_xmags_mp
+ 519  masada_acog_fmj_mp
+ 520  masada_acog_gl_mp
+ 521  masada_acog_heartbeat_mp
+ 522  masada_acog_shotgun_mp
+ 523  masada_acog_silencer_mp
+ 524  masada_acog_xmags_mp
+ 525  masada_eotech_fmj_mp
+ 526  masada_eotech_gl_mp
+ 527  masada_eotech_heartbeat_mp
+ 528  masada_eotech_shotgun_mp
+ 529  masada_eotech_silencer_mp
+ 530  masada_eotech_xmags_mp
+ 531  masada_fmj_gl_mp
+ 532  masada_fmj_heartbeat_mp
+ 533  masada_fmj_reflex_mp
+ 534  masada_fmj_shotgun_mp
+ 535  masada_fmj_silencer_mp
+ 536  masada_fmj_thermal_mp
+ 537  masada_fmj_xmags_mp
+ 538  masada_gl_heartbeat_mp
+ 539  masada_gl_reflex_mp
+ 540  masada_gl_silencer_mp
+ 541  masada_gl_thermal_mp
+ 542  masada_gl_xmags_mp
+ 543  masada_heartbeat_reflex_mp
+ 544  masada_heartbeat_shotgun_mp
+ 545  masada_heartbeat_silencer_mp
+ 546  masada_heartbeat_thermal_mp
+ 547  masada_heartbeat_xmags_mp
+ 548  masada_reflex_shotgun_mp
+ 549  masada_reflex_silencer_mp
+ 550  masada_reflex_xmags_mp
+ 551  masada_shotgun_silencer_mp
+ 552  masada_shotgun_thermal_mp
+ 553  masada_shotgun_xmags_mp
+ 554  masada_silencer_thermal_mp
+ 555  masada_silencer_xmags_mp
+ 556  masada_thermal_xmags_mp
+ 557  famas_mp
+ 558  famas_acog_mp
+ 559  famas_eotech_mp
+ 560  famas_fmj_mp
+ 561  famas_gl_mp
+ 562  gl_famas_mp
+ 563  famas_heartbeat_mp
+ 564  famas_reflex_mp
+ 565  famas_shotgun_mp
+ 566  famas_shotgun_attach_mp
+ 567  famas_silencer_mp
+ 568  famas_thermal_mp
+ 569  famas_xmags_mp
+ 570  famas_acog_fmj_mp
+ 571  famas_acog_gl_mp
+ 572  famas_acog_heartbeat_mp
+ 573  famas_acog_shotgun_mp
+ 574  famas_acog_silencer_mp
+ 575  famas_acog_xmags_mp
+ 576  famas_eotech_fmj_mp
+ 577  famas_eotech_gl_mp
+ 578  famas_eotech_heartbeat_mp
+ 579  famas_eotech_shotgun_mp
+ 580  famas_eotech_silencer_mp
+ 581  famas_eotech_xmags_mp
+ 582  famas_fmj_gl_mp
+ 583  famas_fmj_heartbeat_mp
+ 584  famas_fmj_reflex_mp
+ 585  famas_fmj_shotgun_mp
+ 586  famas_fmj_silencer_mp
+ 587  famas_fmj_thermal_mp
+ 588  famas_fmj_xmags_mp
+ 589  famas_gl_heartbeat_mp
+ 590  famas_gl_reflex_mp
+ 591  famas_gl_silencer_mp
+ 592  famas_gl_thermal_mp
+ 593  famas_gl_xmags_mp
+ 594  famas_heartbeat_reflex_mp
+ 595  famas_heartbeat_shotgun_mp
+ 596  famas_heartbeat_silencer_mp
+ 597  famas_heartbeat_thermal_mp
+ 598  famas_heartbeat_xmags_mp
+ 599  famas_reflex_shotgun_mp
+ 600  famas_reflex_silencer_mp
+ 601  famas_reflex_xmags_mp
+ 602  famas_shotgun_silencer_mp
+ 603  famas_shotgun_thermal_mp
+ 604  famas_shotgun_xmags_mp
+ 605  famas_silencer_thermal_mp
+ 606  famas_silencer_xmags_mp
+ 607  famas_thermal_xmags_mp
+ 608  fal_mp
+ 609  fal_acog_mp
+ 610  fal_eotech_mp
+ 611  fal_fmj_mp
+ 612  fal_gl_mp
+ 613  gl_fal_mp
+ 614  fal_heartbeat_mp
+ 615  fal_reflex_mp
+ 616  fal_shotgun_mp
+ 617  fal_shotgun_attach_mp
+ 618  fal_silencer_mp
+ 619  fal_thermal_mp
+ 620  fal_xmags_mp
+ 621  fal_acog_fmj_mp
+ 622  fal_acog_gl_mp
+ 623  fal_acog_heartbeat_mp
+ 624  fal_acog_shotgun_mp
+ 625  fal_acog_silencer_mp
+ 626  fal_acog_xmags_mp
+ 627  fal_eotech_fmj_mp
+ 628  fal_eotech_gl_mp
+ 629  fal_eotech_heartbeat_mp
+ 630  fal_eotech_shotgun_mp
+ 631  fal_eotech_silencer_mp
+ 632  fal_eotech_xmags_mp
+ 633  fal_fmj_gl_mp
+ 634  fal_fmj_heartbeat_mp
+ 635  fal_fmj_reflex_mp
+ 636  fal_fmj_shotgun_mp
+ 637  fal_fmj_silencer_mp
+ 638  fal_fmj_thermal_mp
+ 639  fal_fmj_xmags_mp
+ 640  fal_gl_heartbeat_mp
+ 641  fal_gl_reflex_mp
+ 642  fal_gl_silencer_mp
+ 643  fal_gl_thermal_mp
+ 644  fal_gl_xmags_mp
+ 645  fal_heartbeat_reflex_mp
+ 646  fal_heartbeat_shotgun_mp
+ 647  fal_heartbeat_silencer_mp
+ 648  fal_heartbeat_thermal_mp
+ 649  fal_heartbeat_xmags_mp
+ 650  fal_reflex_shotgun_mp
+ 651  fal_reflex_silencer_mp
+ 652  fal_reflex_xmags_mp
+ 653  fal_shotgun_silencer_mp
+ 654  fal_shotgun_thermal_mp
+ 655  fal_shotgun_xmags_mp
+ 656  fal_silencer_thermal_mp
+ 657  fal_silencer_xmags_mp
+ 658  fal_thermal_xmags_mp
+ 659  scar_mp
+ 660  scar_acog_mp
+ 661  scar_eotech_mp
+ 662  scar_fmj_mp
+ 663  scar_gl_mp
+ 664  gl_scar_mp
+ 665  scar_heartbeat_mp
+ 666  scar_reflex_mp
+ 667  scar_shotgun_mp
+ 668  scar_shotgun_attach_mp
+ 669  scar_silencer_mp
+ 670  scar_thermal_mp
+ 671  scar_xmags_mp
+ 672  scar_acog_fmj_mp
+ 673  scar_acog_gl_mp
+ 674  scar_acog_heartbeat_mp
+ 675  scar_acog_shotgun_mp
+ 676  scar_acog_silencer_mp
+ 677  scar_acog_xmags_mp
+ 678  scar_eotech_fmj_mp
+ 679  scar_eotech_gl_mp
+ 680  scar_eotech_heartbeat_mp
+ 681  scar_eotech_shotgun_mp
+ 682  scar_eotech_silencer_mp
+ 683  scar_eotech_xmags_mp
+ 684  scar_fmj_gl_mp
+ 685  scar_fmj_heartbeat_mp
+ 686  scar_fmj_reflex_mp
+ 687  scar_fmj_shotgun_mp
+ 688  scar_fmj_silencer_mp
+ 689  scar_fmj_thermal_mp
+ 690  scar_fmj_xmags_mp
+ 691  scar_gl_heartbeat_mp
+ 692  scar_gl_reflex_mp
+ 693  scar_gl_silencer_mp
+ 694  scar_gl_thermal_mp
+ 695  scar_gl_xmags_mp
+ 696  scar_heartbeat_reflex_mp
+ 697  scar_heartbeat_shotgun_mp
+ 698  scar_heartbeat_silencer_mp
+ 699  scar_heartbeat_thermal_mp
+ 700  scar_heartbeat_xmags_mp
+ 701  scar_reflex_shotgun_mp
+ 702  scar_reflex_silencer_mp
+ 703  scar_reflex_xmags_mp
+ 704  scar_shotgun_silencer_mp
+ 705  scar_shotgun_thermal_mp
+ 706  scar_shotgun_xmags_mp
+ 707  scar_silencer_thermal_mp
+ 708  scar_silencer_xmags_mp
+ 709  scar_thermal_xmags_mp
+ 710  tavor_mp
+ 711  tavor_acog_mp
+ 712  tavor_eotech_mp
+ 713  tavor_fmj_mp
+ 714  tavor_gl_mp
+ 715  gl_tavor_mp
+ 716  tavor_heartbeat_mp
+ 717  tavor_reflex_mp
+ 718  tavor_shotgun_mp
+ 719  tavor_shotgun_attach_mp
+ 720  tavor_silencer_mp
+ 721  tavor_thermal_mp
+ 722  tavor_xmags_mp
+ 723  tavor_acog_fmj_mp
+ 724  tavor_acog_gl_mp
+ 725  tavor_acog_heartbeat_mp
+ 726  tavor_acog_shotgun_mp
+ 727  tavor_acog_silencer_mp
+ 728  tavor_acog_xmags_mp
+ 729  tavor_eotech_fmj_mp
+ 730  tavor_eotech_gl_mp
+ 731  tavor_eotech_heartbeat_mp
+ 732  tavor_eotech_shotgun_mp
+ 733  tavor_eotech_silencer_mp
+ 734  tavor_eotech_xmags_mp
+ 735  tavor_fmj_gl_mp
+ 736  tavor_fmj_heartbeat_mp
+ 737  tavor_fmj_reflex_mp
+ 738  tavor_fmj_shotgun_mp
+ 739  tavor_fmj_silencer_mp
+ 740  tavor_fmj_thermal_mp
+ 741  tavor_fmj_xmags_mp
+ 742  tavor_gl_heartbeat_mp
+ 743  tavor_gl_reflex_mp
+ 744  tavor_gl_silencer_mp
+ 745  tavor_gl_thermal_mp
+ 746  tavor_gl_xmags_mp
+ 747  tavor_heartbeat_reflex_mp
+ 748  tavor_heartbeat_shotgun_mp
+ 749  tavor_heartbeat_silencer_mp
+ 750  tavor_heartbeat_thermal_mp
+ 751  tavor_heartbeat_xmags_mp
+ 752  tavor_reflex_shotgun_mp
+ 753  tavor_reflex_silencer_mp
+ 754  tavor_reflex_xmags_mp
+ 755  tavor_shotgun_silencer_mp
+ 756  tavor_shotgun_thermal_mp
+ 757  tavor_shotgun_xmags_mp
+ 758  tavor_silencer_thermal_mp
+ 759  tavor_silencer_xmags_mp
+ 760  tavor_thermal_xmags_mp
+ 761  gl_mp
+ 762  m79_mp
+ 763  rpg_mp
+ 764  at4_mp
+ 765  stinger_mp
+ 766  javelin_mp
+ 767  barrett_mp
+ 768  barrett_acog_mp
+ 769  barrett_fmj_mp
+ 770  barrett_heartbeat_mp
+ 771  barrett_silencer_mp
+ 772  barrett_thermal_mp
+ 773  barrett_xmags_mp
+ 774  barrett_acog_fmj_mp
+ 775  barrett_acog_heartbeat_mp
+ 776  barrett_acog_silencer_mp
+ 777  barrett_acog_xmags_mp
+ 778  barrett_fmj_heartbeat_mp
+ 779  barrett_fmj_silencer_mp
+ 780  barrett_fmj_thermal_mp
+ 781  barrett_fmj_xmags_mp
+ 782  barrett_heartbeat_silencer_mp
+ 783  barrett_heartbeat_thermal_mp
+ 784  barrett_heartbeat_xmags_mp
+ 785  barrett_silencer_thermal_mp
+ 786  barrett_silencer_xmags_mp
+ 787  barrett_thermal_xmags_mp
+ 788  wa2000_mp
+ 789  wa2000_acog_mp
+ 790  wa2000_fmj_mp
+ 791  wa2000_heartbeat_mp
+ 792  wa2000_silencer_mp
+ 793  wa2000_thermal_mp
+ 794  wa2000_xmags_mp
+ 795  wa2000_acog_fmj_mp
+ 796  wa2000_acog_heartbeat_mp
+ 797  wa2000_acog_silencer_mp
+ 798  wa2000_acog_xmags_mp
+ 799  wa2000_fmj_heartbeat_mp
+ 800  wa2000_fmj_silencer_mp
+ 801  wa2000_fmj_thermal_mp
+ 802  wa2000_fmj_xmags_mp
+ 803  wa2000_heartbeat_silencer_mp
+ 804  wa2000_heartbeat_thermal_mp
+ 805  wa2000_heartbeat_xmags_mp
+ 806  wa2000_silencer_thermal_mp
+ 807  wa2000_silencer_xmags_mp
+ 808  wa2000_thermal_xmags_mp
+ 809  m21_mp
+ 810  m21_acog_mp
+ 811  m21_fmj_mp
+ 812  m21_heartbeat_mp
+ 813  m21_silencer_mp
+ 814  m21_thermal_mp
+ 815  m21_xmags_mp
+ 816  m21_acog_fmj_mp
+ 817  m21_acog_heartbeat_mp
+ 818  m21_acog_silencer_mp
+ 819  m21_acog_xmags_mp
+ 820  m21_fmj_heartbeat_mp
+ 821  m21_fmj_silencer_mp
+ 822  m21_fmj_thermal_mp
+ 823  m21_fmj_xmags_mp
+ 824  m21_heartbeat_silencer_mp
+ 825  m21_heartbeat_thermal_mp
+ 826  m21_heartbeat_xmags_mp
+ 827  m21_silencer_thermal_mp
+ 828  m21_silencer_xmags_mp
+ 829  m21_thermal_xmags_mp
+ 830  cheytac_mp
+ 831  cheytac_acog_mp
+ 832  cheytac_fmj_mp
+ 833  cheytac_heartbeat_mp
+ 834  cheytac_silencer_mp
+ 835  cheytac_thermal_mp
+ 836  cheytac_xmags_mp
+ 837  cheytac_acog_fmj_mp
+ 838  cheytac_acog_heartbeat_mp
+ 839  cheytac_acog_silencer_mp
+ 840  cheytac_acog_xmags_mp
+ 841  cheytac_fmj_heartbeat_mp
+ 842  cheytac_fmj_silencer_mp
+ 843  cheytac_fmj_thermal_mp
+ 844  cheytac_fmj_xmags_mp
+ 845  cheytac_heartbeat_silencer_mp
+ 846  cheytac_heartbeat_thermal_mp
+ 847  cheytac_heartbeat_xmags_mp
+ 848  cheytac_silencer_thermal_mp
+ 849  cheytac_silencer_xmags_mp
+ 850  cheytac_thermal_xmags_mp
+ 851  ranger_mp
+ 852  ranger_akimbo_mp
+ 853  ranger_fmj_mp
+ 854  ranger_akimbo_fmj_mp
+ 855  model1887_mp
+ 856  model1887_akimbo_mp
+ 857  model1887_fmj_mp
+ 858  model1887_akimbo_fmj_mp
+ 859  striker_mp
+ 860  striker_eotech_mp
+ 861  striker_fmj_mp
+ 862  striker_grip_mp
+ 863  striker_reflex_mp
+ 864  striker_silencer_mp
+ 865  striker_xmags_mp
+ 866  striker_eotech_fmj_mp
+ 867  striker_eotech_grip_mp
+ 868  striker_eotech_silencer_mp
+ 869  striker_eotech_xmags_mp
+ 870  striker_fmj_grip_mp
+ 871  striker_fmj_reflex_mp
+ 872  striker_fmj_silencer_mp
+ 873  striker_fmj_xmags_mp
+ 874  striker_grip_reflex_mp
+ 875  striker_grip_silencer_mp
+ 876  striker_grip_xmags_mp
+ 877  striker_reflex_silencer_mp
+ 878  striker_reflex_xmags_mp
+ 879  striker_silencer_xmags_mp
+ 880  aa12_mp
+ 881  aa12_eotech_mp
+ 882  aa12_fmj_mp
+ 883  aa12_grip_mp
+ 884  aa12_reflex_mp
+ 885  aa12_silencer_mp
+ 886  aa12_xmags_mp
+ 887  aa12_eotech_fmj_mp
+ 888  aa12_eotech_grip_mp
+ 889  aa12_eotech_silencer_mp
+ 890  aa12_eotech_xmags_mp
+ 891  aa12_fmj_grip_mp
+ 892  aa12_fmj_reflex_mp
+ 893  aa12_fmj_silencer_mp
+ 894  aa12_fmj_xmags_mp
+ 895  aa12_grip_reflex_mp
+ 896  aa12_grip_silencer_mp
+ 897  aa12_grip_xmags_mp
+ 898  aa12_reflex_silencer_mp
+ 899  aa12_reflex_xmags_mp
+ 900  aa12_silencer_xmags_mp
+ 901  m1014_mp
+ 902  m1014_eotech_mp
+ 903  m1014_fmj_mp
+ 904  m1014_grip_mp
+ 905  m1014_reflex_mp
+ 906  m1014_silencer_mp
+ 907  m1014_xmags_mp
+ 908  m1014_eotech_fmj_mp
+ 909  m1014_eotech_grip_mp
+ 910  m1014_eotech_silencer_mp
+ 911  m1014_eotech_xmags_mp
+ 912  m1014_fmj_grip_mp
+ 913  m1014_fmj_reflex_mp
+ 914  m1014_fmj_silencer_mp
+ 915  m1014_fmj_xmags_mp
+ 916  m1014_grip_reflex_mp
+ 917  m1014_grip_silencer_mp
+ 918  m1014_grip_xmags_mp
+ 919  m1014_reflex_silencer_mp
+ 920  m1014_reflex_xmags_mp
+ 921  m1014_silencer_xmags_mp
+ 922  spas12_mp
+ 923  spas12_eotech_mp
+ 924  spas12_fmj_mp
+ 925  spas12_grip_mp
+ 926  spas12_reflex_mp
+ 927  spas12_silencer_mp
+ 928  spas12_xmags_mp
+ 929  spas12_eotech_fmj_mp
+ 930  spas12_eotech_grip_mp
+ 931  spas12_eotech_silencer_mp
+ 932  spas12_eotech_xmags_mp
+ 933  spas12_fmj_grip_mp
+ 934  spas12_fmj_reflex_mp
+ 935  spas12_fmj_silencer_mp
+ 936  spas12_fmj_xmags_mp
+ 937  spas12_grip_reflex_mp
+ 938  spas12_grip_silencer_mp
+ 939  spas12_grip_xmags_mp
+ 940  spas12_reflex_silencer_mp
+ 941  spas12_reflex_xmags_mp
+ 942  spas12_silencer_xmags_mp
+ 943  rpd_mp
+ 944  rpd_acog_mp
+ 945  rpd_eotech_mp
+ 946  rpd_fmj_mp
+ 947  rpd_grip_mp
+ 948  rpd_heartbeat_mp
+ 949  rpd_reflex_mp
+ 950  rpd_silencer_mp
+ 951  rpd_thermal_mp
+ 952  rpd_xmags_mp
+ 953  rpd_acog_fmj_mp
+ 954  rpd_acog_grip_mp
+ 955  rpd_acog_heartbeat_mp
+ 956  rpd_acog_silencer_mp
+ 957  rpd_acog_xmags_mp
+ 958  rpd_eotech_fmj_mp
+ 959  rpd_eotech_grip_mp
+ 960  rpd_eotech_heartbeat_mp
+ 961  rpd_eotech_silencer_mp
+ 962  rpd_eotech_xmags_mp
+ 963  rpd_fmj_grip_mp
+ 964  rpd_fmj_heartbeat_mp
+ 965  rpd_fmj_reflex_mp
+ 966  rpd_fmj_silencer_mp
+ 967  rpd_fmj_thermal_mp
+ 968  rpd_fmj_xmags_mp
+ 969  rpd_grip_heartbeat_mp
+ 970  rpd_grip_reflex_mp
+ 971  rpd_grip_silencer_mp
+ 972  rpd_grip_thermal_mp
+ 973  rpd_grip_xmags_mp
+ 974  rpd_heartbeat_reflex_mp
+ 975  rpd_heartbeat_silencer_mp
+ 976  rpd_heartbeat_thermal_mp
+ 977  rpd_heartbeat_xmags_mp
+ 978  rpd_reflex_silencer_mp
+ 979  rpd_reflex_xmags_mp
+ 980  rpd_silencer_thermal_mp
+ 981  rpd_silencer_xmags_mp
+ 982  rpd_thermal_xmags_mp
+ 983  sa80_mp
+ 984  sa80_acog_mp
+ 985  sa80_eotech_mp
+ 986  sa80_fmj_mp
+ 987  sa80_grip_mp
+ 988  sa80_heartbeat_mp
+ 989  sa80_reflex_mp
+ 990  sa80_silencer_mp
+ 991  sa80_thermal_mp
+ 992  sa80_xmags_mp
+ 993  sa80_acog_fmj_mp
+ 994  sa80_acog_grip_mp
+ 995  sa80_acog_heartbeat_mp
+ 996  sa80_acog_silencer_mp
+ 997  sa80_acog_xmags_mp
+ 998  sa80_eotech_fmj_mp
+ 999  sa80_eotech_grip_mp
+1000  sa80_eotech_heartbeat_mp
+1001  sa80_eotech_silencer_mp
+1002  sa80_eotech_xmags_mp
+1003  sa80_fmj_grip_mp
+1004  sa80_fmj_heartbeat_mp
+1005  sa80_fmj_reflex_mp
+1006  sa80_fmj_silencer_mp
+1007  sa80_fmj_thermal_mp
+1008  sa80_fmj_xmags_mp
+1009  sa80_grip_heartbeat_mp
+1010  sa80_grip_reflex_mp
+1011  sa80_grip_silencer_mp
+1012  sa80_grip_thermal_mp
+1013  sa80_grip_xmags_mp
+1014  sa80_heartbeat_reflex_mp
+1015  sa80_heartbeat_silencer_mp
+1016  sa80_heartbeat_thermal_mp
+1017  sa80_heartbeat_xmags_mp
+1018  sa80_reflex_silencer_mp
+1019  sa80_reflex_xmags_mp
+1020  sa80_silencer_thermal_mp
+1021  sa80_silencer_xmags_mp
+1022  sa80_thermal_xmags_mp
+1023  mg4_mp
+1024  mg4_acog_mp
+1025  mg4_eotech_mp
+1026  mg4_fmj_mp
+1027  mg4_grip_mp
+1028  mg4_heartbeat_mp
+1029  mg4_reflex_mp
+1030  mg4_silencer_mp
+1031  mg4_thermal_mp
+1032  mg4_xmags_mp
+1033  mg4_acog_fmj_mp
+1034  mg4_acog_grip_mp
+1035  mg4_acog_heartbeat_mp
+1036  mg4_acog_silencer_mp
+1037  mg4_acog_xmags_mp
+1038  mg4_eotech_fmj_mp
+1039  mg4_eotech_grip_mp
+1040  mg4_eotech_heartbeat_mp
+1041  mg4_eotech_silencer_mp
+1042  mg4_eotech_xmags_mp
+1043  mg4_fmj_grip_mp
+1044  mg4_fmj_heartbeat_mp
+1045  mg4_fmj_reflex_mp
+1046  mg4_fmj_silencer_mp
+1047  mg4_fmj_thermal_mp
+1048  mg4_fmj_xmags_mp
+1049  mg4_grip_heartbeat_mp
+1050  mg4_grip_reflex_mp
+1051  mg4_grip_silencer_mp
+1052  mg4_grip_thermal_mp
+1053  mg4_grip_xmags_mp
+1054  mg4_heartbeat_reflex_mp
+1055  mg4_heartbeat_silencer_mp
+1056  mg4_heartbeat_thermal_mp
+1057  mg4_heartbeat_xmags_mp
+1058  mg4_reflex_silencer_mp
+1059  mg4_reflex_xmags_mp
+1060  mg4_silencer_thermal_mp
+1061  mg4_silencer_xmags_mp
+1062  mg4_thermal_xmags_mp
+1063  m240_mp
+1064  m240_acog_mp
+1065  m240_eotech_mp
+1066  m240_fmj_mp
+1067  m240_grip_mp
+1068  m240_heartbeat_mp
+1069  m240_reflex_mp
+1070  m240_silencer_mp
+1071  m240_thermal_mp
+1072  m240_xmags_mp
+1073  m240_acog_fmj_mp
+1074  m240_acog_grip_mp
+1075  m240_acog_heartbeat_mp
+1076  m240_acog_silencer_mp
+1077  m240_acog_xmags_mp
+1078  m240_eotech_fmj_mp
+1079  m240_eotech_grip_mp
+1080  m240_eotech_heartbeat_mp
+1081  m240_eotech_silencer_mp
+1082  m240_eotech_xmags_mp
+1083  m240_fmj_grip_mp
+1084  m240_fmj_heartbeat_mp
+1085  m240_fmj_reflex_mp
+1086  m240_fmj_silencer_mp
+1087  m240_fmj_thermal_mp
+1088  m240_fmj_xmags_mp
+1089  m240_grip_heartbeat_mp
+1090  m240_grip_reflex_mp
+1091  m240_grip_silencer_mp
+1092  m240_grip_thermal_mp
+1093  m240_grip_xmags_mp
+1094  m240_heartbeat_reflex_mp
+1095  m240_heartbeat_silencer_mp
+1096  m240_heartbeat_thermal_mp
+1097  m240_heartbeat_xmags_mp
+1098  m240_reflex_silencer_mp
+1099  m240_reflex_xmags_mp
+1100  m240_silencer_thermal_mp
+1101  m240_silencer_xmags_mp
+1102  m240_thermal_xmags_mp
+1103  aug_mp
+1104  aug_acog_mp
+1105  aug_eotech_mp
+1106  aug_fmj_mp
+1107  aug_grip_mp
+1108  aug_heartbeat_mp
+1109  aug_reflex_mp
+1110  aug_silencer_mp
+1111  aug_thermal_mp
+1112  aug_xmags_mp
+1113  aug_acog_fmj_mp
+1114  aug_acog_grip_mp
+1115  aug_acog_heartbeat_mp
+1116  aug_acog_silencer_mp
+1117  aug_acog_xmags_mp
+1118  aug_eotech_fmj_mp
+1119  aug_eotech_grip_mp
+1120  aug_eotech_heartbeat_mp
+1121  aug_eotech_silencer_mp
+1122  aug_eotech_xmags_mp
+1123  aug_fmj_grip_mp
+1124  aug_fmj_heartbeat_mp
+1125  aug_fmj_reflex_mp
+1126  aug_fmj_silencer_mp
+1127  aug_fmj_thermal_mp
+1128  aug_fmj_xmags_mp
+1129  aug_grip_heartbeat_mp
+1130  aug_grip_reflex_mp
+1131  aug_grip_silencer_mp
+1132  aug_grip_thermal_mp
+1133  aug_grip_xmags_mp
+1134  aug_heartbeat_reflex_mp
+1135  aug_heartbeat_silencer_mp
+1136  aug_heartbeat_thermal_mp
+1137  aug_heartbeat_xmags_mp
+1138  aug_reflex_silencer_mp
+1139  aug_reflex_xmags_mp
+1140  aug_silencer_thermal_mp
+1141  aug_silencer_xmags_mp
+1142  aug_thermal_xmags_mp
+1143  c4_mp
+1144  claymore_mp
+1145  airdrop_marker_mp
+1146  semtex_mp
+1147  frag_grenade_mp
+1148  flash_grenade_mp
+1149  smoke_grenade_mp
+1150  concussion_grenade_mp
+1151  throwingknife_mp
+1152  onemanarmy_mp
+1153  flare_mp
+1154  scavenger_bag_mp
+1155  frag_grenade_short_mp
+1157  briefcase_bomb_mp
+1158  briefcase_bomb_defuse_mp
+1159  killstreak_uav_mp
+1160  killstreak_helicopter_mp
+1161  killstreak_ac130_mp
+1162  killstreak_predator_missile_mp
+1163  killstreak_helicopter_minigun_mp
+1164  killstreak_nuke_mp
+1165  killstreak_precision_airstrike_mp
+1166  killstreak_counter_uav_mp
+1167  killstreak_sentry_mp
+1168  airdrop_sentry_marker_mp
+1169  killstreak_helicopter_flares_mp
+1170  killstreak_emp_mp
+1171  airdrop_mega_marker_mp
+1172  killstreak_stealth_airstrike_mp
+1173  killstreak_harrier_airstrike_mp
+1174  ac130_25mm_mp
+1175  ac130_40mm_mp
+1176  ac130_105mm_mp
+1177  remotemissile_projectile_mp
+1178  stealth_bomb_mp
+1179  artillery_mp
+1180  harrier_missile_mp
+1181  harrier_20mm_mp
+1182  harrier_ffar_mp
+1187  heli_remote_mp
+1188  pavelow_minigun_mp
+1190  nuke_mp
+1191  barrel_mp
+1192  lightstick_mp
+1193  throwingknife_rhand_mp
+```

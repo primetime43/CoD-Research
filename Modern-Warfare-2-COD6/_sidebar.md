@@ -10,3 +10,4 @@
   - [Function Addresses](PS3/Function-Addresses.md)
   - [Memory Offsets](PS3/Memory-Offsets.md)
   - [Multiplayer Map Names](PS3/Multiplayer-Map-Names.md)
+  - [Multiplayer Weapon Identifiers](PS3/Weapon-Identifiers.md)

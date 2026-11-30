@@ -74,3 +74,16 @@ An older 1.07 community library names HUD helpers for movement, fading, font-sca
 | `G_GetWeaponIndexForName` | `0x00294D34` |
 
 The separate 1.13 tutorial offers earlier context on finding the entity and client arrays. Its screenshots require sign-in. [Ghosts Tutorial Collection](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/744058-tutorial-collection-ghosts.html)
+
+## Soldier and class fields in 1.13 and 1.14
+
+Mango_Knife's opening post labels its table 1.14. A quoted earlier revision on page 46 still labels its table 1.13. Both give a soldier stride of `0x564` and a class stride of `0x80` for the class fields. The soldier-name row below uses the soldier stride. These are reported profile locations. [1.14 opening post](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/711738-call-duty-ghosts-addresses-thread-114a.html) · [Quoted 1.13 revision](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/711738-call-duty-ghosts-addresses-thread-114a-46.html)
+
+| Field for first soldier or first class | 1.13 address | 1.14 address |
+| --- | --- | --- |
+| Soldier name | `0x017AE8B9` | `0x0179EDB9` |
+| Class name | `0x017AE5BB` | `0x0179EABB` |
+| Primary weapon field | `0x017AE5D6` | `0x0179EAD6` |
+| Secondary weapon field | `0x017AE5E4` | `0x0179EAE4` |
+
+All four 1.14 locations are `0xFB00` lower than the corresponding 1.13 locations. Within class 1, the primary and secondary fields sit `0x1B` and `0x29` bytes after the class-name location in both tables. Those observations establish the spacing within these reported groups and leave the rest of the profile layout unconfirmed.

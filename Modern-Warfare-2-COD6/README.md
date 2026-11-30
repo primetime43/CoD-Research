@@ -27,6 +27,7 @@ Documentation on the FastFile (.ff) archive format and Zone files.
 - [Function addresses](PS3/Function-Addresses.md) - The 528-entry NextGenUpdate engine function list
 - [Memory offsets](PS3/Memory-Offsets.md) - Client and entity layouts, stats, playlists, and brushmodels
 - [Multiplayer map names](PS3/Multiplayer-Map-Names.md) - Map-name fragments used by the NextGenUpdate collection's PS3 lookup
+- [Multiplayer weapon identifiers](PS3/Weapon-Identifiers.md) - 1,166 names and values from the PS3 collection's enum
 
 ### Key MW2 Differences from CoD4/WaW
 
