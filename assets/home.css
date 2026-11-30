@@ -1,11 +1,13 @@
 :root {
   color-scheme: dark;
-  --background: #101210;
-  --surface: #161916;
-  --line: #30362e;
+  --background: #111b14;
+  --surface: #1b261d;
+  --line: #3b5140;
   --text: #f4f4ee;
-  --muted: #b8bfb3;
+  --muted: #c6cfc0;
   --accent: #e9b777;
+  --grid-line: rgb(187 214 170 / 8%);
+  --grid-size: 3.5rem;
   --display-font: "Bahnschrift", "Segoe UI", system-ui, sans-serif;
   font-family: "Segoe UI", system-ui, sans-serif;
   background: var(--background);
@@ -18,7 +20,15 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
   line-height: 1.55;
+  background:
+    linear-gradient(var(--grid-line) 1px, transparent 1px) center top / var(--grid-size) var(--grid-size),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) center top / var(--grid-size) var(--grid-size),
+    radial-gradient(ellipse at 88% 3%, #63401f 0%, transparent 51rem),
+    radial-gradient(ellipse at 2% 36%, #345437 0%, transparent 56rem),
+    radial-gradient(ellipse at 100% 100%, #294a3b 0%, transparent 44rem),
+    var(--background);
 }
 
 a {
@@ -51,6 +61,7 @@ a:focus-visible {
 
 .site-header {
   border-bottom: 1px solid var(--line);
+  background: rgb(12 23 15 / 77%);
 }
 
 .header-inner,
@@ -239,7 +250,7 @@ h2 {
   padding: clamp(1.3rem, 3vw, 2.1rem);
   border: 1px solid var(--line);
   border-radius: 0.65rem;
-  background: var(--surface);
+  background: linear-gradient(125deg, #253d2c, var(--surface) 74%);
 }
 
 .resources p {
@@ -268,6 +279,7 @@ h2 {
 .site-footer {
   margin-top: clamp(2.5rem, 5vw, 4rem);
   border-top: 1px solid var(--line);
+  background: rgb(12 23 15 / 77%);
 }
 
 @media (max-width: 56rem) {
@@ -277,6 +289,10 @@ h2 {
 }
 
 @media (max-width: 34rem) {
+  :root {
+    --grid-size: 2.25rem;
+  }
+
   .container {
     width: calc(100% - 2rem);
   }
