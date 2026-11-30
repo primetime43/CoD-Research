@@ -36,6 +36,7 @@ Documentation on the FastFile (.ff) archive format and Zone files.
 
 ### Memory Research
 - [Offsets/](Offsets/) - Memory offsets for PS3 and PC
+- [PS3 runtime references](Offsets/PS3/Offsets.md) - Engine and client tables, plus a title update 1.07 research lead
 - [Structs/](Structs/) - Data structures used by the game engine
 
 ### DemonWare and Online Systems
@@ -59,6 +60,7 @@ custom-server implementation.
 ### Other
 - [Ultimate_WaW_DVAR_List.md](Ultimate_WaW_DVAR_List.md) - Community DVar lists and a hash-identified Xbox 360 dump
 - [Zombies Map Identifiers](Zombies-Map-Identifiers.md) - Internal map names used by scripts and server rotations
+- [Multiplayer Map Identifiers](Multiplayer-Map-Identifiers.md) - Base map IDs and an early server rotation reference
 - [Weapon Identifiers](Weapon-Identifiers.md) - Multiplayer and Zombies weapon strings from community scripts
 
 ## External References

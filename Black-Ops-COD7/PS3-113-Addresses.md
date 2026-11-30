@@ -22,6 +22,22 @@ iNDMx's June 24, 2014 collection lists locations for multiplayer and Zombies sep
 
 A second 1.13 multiplayer collection uses the same client base and stride in its position-reading example. It reads a three-component float vector at client-relative `0x24`, `0x28`, and `0x2C`. The post also lists `0x012AB290` as a multiplayer entity-array location. Keep that separate from the client array at `0x013950C8`. [Updated multiplayer collection](https://nextgenupdate.com/forums/black-ops-mods-patches-tutorials/785751-113-black-ops-1-multiplayer-offsetsaddresses-scripts-etc-collection-updated-2.html)
 
+### Multiplayer model, HUD, and DVar symbols
+
+A later page of the 1.13 community thread credits SC58 with these multiplayer addresses. The post leaves the region and executable hash unspecified. The same thread identifies different model and string lookups under Zombies. [NextGenUpdate 1.13 symbol lists](https://nextgenupdate.com/forums/black-ops-mods-patches-tutorials/745898-bo1-offsetsaddresses-scripts-thread-113a-6.html)
+
+| Multiplayer symbol | Reported address |
+| --- | --- |
+| `G_LocalizedStringIndex` | `0x00370638` |
+| `G_MaterialIndex` | `0x003705D0` |
+| `G_ModelIndex` | `0x0036FFA0` |
+| `G_SetModel` | `0x003701D8` |
+| `HudElem_Alloc` | `0x00370238` |
+| `Dvar_GetBool` | `0x004C4FF0` |
+| `Dvar_GetString` | `0x004C7370` |
+
+The multiplayer declaration for `HudElem_Alloc` lists client and team numbers as its two arguments. The localized-string and material lookup addresses are each `0x6BA98` higher than their reported Zombies counterparts. The shared difference describes those two symbols.
+
 ## Zombies
 
 The Zombies table gives a per-client stride of `0x1D30`. The in-game fields below are addresses as printed in the post.
