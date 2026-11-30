@@ -1,5 +1,24 @@
 # Black Ops II Engine and GSC Research
 
+## PS3 title update 1.15 HUD observations
+
+FeverDEX's November 2013 example uses `0x015D8400` as its HUD pool base and clears `0x88` bytes for a new record. The `0x88` length agrees with the later 1.18 report's HUD stride, while the reported pool bases differ. The offsets below are those declared in the 1.15 example. [1.15 HUD element thread](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/697315-115-cexdex-hud-elem-menu-base.html)
+
+| Label or field | Entry-relative offset |
+| --- | --- |
+| X and Y | `0x00`, `0x04` |
+| Font size | `0x0C` |
+| Color | `0x18` |
+| Glow color | `0x44` |
+| Width and height | `0x58`, `0x5A` |
+| Text | `0x62` |
+| Type | `0x6D` |
+| Material | `0x71` |
+| Shader offset | `0x74` |
+| Client | `0x7C` |
+
+The example converts width and height to two-byte values, passes coordinates as floats, and packs color as RGBA. It declares separate labels for material and shader offset. Its icon helper uses the material label, leaving the purpose of the shader-offset label unconfirmed. [Published helper code](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/697315-115-cexdex-hud-elem-menu-base.html)
+
 ## PS3 title update 1.18 runtime references
 
 Shark's 1.18 collection and its examples give the runtime locations below. The client base and stride, entity base, and HUD pool address match the community 1.19 reports later on this page. The entity and HUD strides shown here come from the 1.18 source. [1.18 Address & Script Thread](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/735504-black-ops-2-address-script-thread-118a-2.html)

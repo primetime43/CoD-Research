@@ -73,6 +73,33 @@ An older 1.07 community library names HUD helpers for movement, fading, font-sca
 | `G_CallSpawnEntity` | `0x0028AB00` |
 | `G_GetWeaponIndexForName` | `0x00294D34` |
 
+### HUD element records in 1.16
+
+The 1.16 collections by S63 and Advancer report the HUD pool at `0x00D87C88` and the localized-string lookup at `0x00034348`. S63's helpers index the pool with a stride of `0xB8` and describe the following entry-relative fields. The published declarations and accesses are community observations. [S63's 1.16 HUD declaration](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating.html) · [Advancer's 1.16 address table](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/786799-ghosts-addresses-c-stuff-116a.html)
+
+| Field or source label | Offset |
+| --- | --- |
+| Type | `0x00` |
+| X, Y, Z | `0x04`, `0x08`, `0x0C` |
+| Target entity | `0x10` |
+| Font scale | `0x14` |
+| Font | `0x24` |
+| Origin and screen alignment | `0x28`, `0x2C` |
+| Color and previous color | `0x30`, `0x34` |
+| Label and text index | `0x40`, `0x42` |
+| Width and height | `0x44`, `0x48` |
+| Material index | `0x4C` |
+| Previous X and Y | `0x60`, `0x64` |
+| Move start time and duration | `0x70`, `0x74` |
+| Value and sort | `0x80`, `0x88` |
+| Glow color | `0x8C` |
+| Sound ID | `0xA0` |
+| Flags and client | `0xA4`, `0xA8` |
+
+The text helper uses a 16-bit localized text index, 32-bit floats for X, Y, and font scale, and four RGBA bytes for each of the color and glow-color fields. Its timing helper reads a 32-bit value at `level_locals_t + 0x540`, with `level_locals_t` reported as `0x00DB5D04` in 1.16. [1.16 HUD helpers](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating.html)
+
+The 1.16 pool base is `0x100` lower than the 1.14 base reported above. The localized-string function is `0xF0` lower in the 1.16 reports. These differences are specific to the two symbols.
+
 The separate 1.13 tutorial offers earlier context on finding the entity and client arrays. Its screenshots require sign-in. [Ghosts Tutorial Collection](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/744058-tutorial-collection-ghosts.html)
 
 ## Soldier and class fields in 1.13 and 1.14
