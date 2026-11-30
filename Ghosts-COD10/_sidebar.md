@@ -2,6 +2,7 @@
 - [Home](/)
 - [PS3 Runtime Layouts](PS3-Runtime-Layouts.md)
 - [Xbox 360 Engine Addresses](Xbox-360-Engine-Addresses.md)
+- [Custom Mode Save Offsets](Custom-Mode-Saves.md)
 
 - **FastFiles**
   - [Overview](FastFiles/FastFiles.md)

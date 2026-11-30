@@ -19,6 +19,19 @@ CraigChrist8239's March 2010 Se7enSins collection lists builtins registered by t
 | `setshader` | `0x8222BB88` | `0x00` |
 | `changefontscaleovertime` | `0x8222C658` | `0x00` |
 
+## TU7 rendering and loading symbols
+
+Im A Hooker's May 2012 Se7enSins post is tagged Xbox 360 and labels the addresses TU7. It gives C-style signatures for the client drawing and loading routines. The media ID and executable hash are unspecified. [Se7enSins TU7 function list](https://www.se7ensins.com/forums/threads/mini-release-mw2-tu7-a-few-functions-with-adresses-list.726466/)
+
+| Symbol | Reported address | Arguments of interest in the declaration |
+| --- | --- | --- |
+| `CL_StartLoading` | `0x82138A10` | Map and game-type strings |
+| `CL_DrawRect` | `0x82139348` | Integer position and dimensions, color pointer |
+| `CL_DrawTextPhysical` | `0x82146178` | Character limit, font pointer, floating-point position and scale, color, style |
+| `CL_DrawTextWithCursor` | `0x82146378` | Screen placement pointer, alignment, cursor position and character, text drawing arguments |
+| `CL_RegisterFont` | `0x82146488` | Font name and image-track argument |
+| `R_RegisterFont` | `0x8234DC20` | Font name and image-track argument |
+
 ## TU8 engine symbols
 
 DArK x1337HaX's May 2013 TU8 collection includes the following absolute addresses in its C++ examples. It leaves the media ID and executable hash unspecified. CraigChrist8239's Xbox 360 TU8 source independently declares `Dvar_GetString` at the same address, taking a DVar name and returning a character pointer. [Se7enSins TU8 Managed Code List](https://www.se7ensins.com/forums/threads/tu8-managed-code-list-post-codes-sources-here-c-and-c.922574/) · [TU8 DVar source](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Modern-Warfare-2/blob/master/Dvar.cpp)
