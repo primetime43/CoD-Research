@@ -1,0 +1,50 @@
+# MW3 1.24 Engine Addresses
+
+seb5594 opened the thread on July 5, 2014 with a 1.24 symbol list focused on HUD elements. The entries below include the script-facing HUD calls, renderer entry points, and script helpers needed to identify the relevant subsystems in a disassembly. The post does not identify a region or executable hash. [Some Addresses (1.24)](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/746029-some-addresses-124a-3.html)
+
+| Subsystem | Symbol | Address |
+| --- | --- | --- |
+| HUD script | `HECmd_SetText` | `0x00188BA0` |
+| HUD script | `HECmd_SetClock` | `0x00189400` |
+| HUD script | `HECmd_SetClockUp` | `0x00189440` |
+| HUD script | `HECmd_SetValue` | `0x00189480` |
+| HUD script | `HECmd_SetWaypoint` | `0x00189538` |
+| HUD script | `HECmd_FadeOverTime` | `0x00189828` |
+| HUD script | `HECmd_ScaleOverTime` | `0x00189940` |
+| HUD script | `HECmd_MoveOverTime` | `0x00189A58` |
+| HUD script | `HECmd_Reset` | `0x00189CA8` |
+| HUD script | `HECmd_Destroy` | `0x00189D08` |
+| HUD lifecycle | `HudElem_SetDefaults` | `0x00187168` |
+| HUD lifecycle | `HudElem_DestroyAll` | `0x001872E8` |
+| HUD lifecycle | `Scr_FreeHudElem` | `0x001BB09C` |
+| HUD rendering | `BG_LerpHudColors` | `0x00020110` |
+| HUD rendering | `GetSortedHudElems` | `0x000745A4` |
+| HUD rendering | `DrawSingleHudElem2d` | `0x00075C48` |
+| HUD rendering | `CG_Draw2dHudElems` | `0x000763B0` |
+| UI | `UI_AnyMenuVisible` | `0x003CB0C0` |
+| Script VM | `Scr_GetFloat` | `0x002204B0` |
+| Script VM | `Scr_GetString` | `0x00220948` |
+| Script VM | `Scr_GetConstString` | `0x00215794` |
+| Script VM | `FindVariableIndexInternal2` | `0x00212880` |
+| Script strings | `SL_ConvertToString` | `0x00210FE0` |
+| Script strings | `SL_GetStringForVector` | `0x00211F20` |
+| Brushmodels | `SP_script_brushmodel` | `0x001B6F18` |
+| Brushmodels | `SV_SetBrushModel` | `0x0022925C` |
+| Entities | `SV_LinkEntity` | `0x00237848` |
+| Entities | `SV_UnlinkEntity` | `0x002377B8` |
+
+The author suggests that HUD allocation is part of `Gscr_NewHudElement` in MW2 and MW3. Treat this as a hypothesis to check against the two executables. The thread also includes examples of the type names in the function signatures, such as `scr_entref_t`, `hudelem_s`, and `game_hudelem_s`. [NextGenUpdate discussion](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/746029-some-addresses-124a-3.html)
+
+## Separate DVar address collection
+
+The 2013 DVar thread lists configuration symbols and addresses. A reply identifies the table as Xbox 360. Its title update remains unspecified. These examples preserve one consecutive group for foliage audio. [MW3 Dvar Offsets](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/623217-mw3-dvar-offsets.html)
+
+| DVar | Address |
+| --- | --- |
+| `bg_foliagesnd_minspeed` | `0x83777034` |
+| `bg_foliagesnd_maxspeed` | `0x83777078` |
+| `bg_foliagesnd_slowinterval` | `0x837770BC` |
+| `bg_foliagesnd_fastinterval` | `0x83777100` |
+| `bg_foliagesnd_resetinterval` | `0x83777144` |
+
+The reported addresses in this group are `0x44` bytes apart. The spacing alone does not establish the size of a general DVar record.

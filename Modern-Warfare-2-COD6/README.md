@@ -19,6 +19,7 @@ Documentation covers platform-specific differences where applicable:
 Documentation on the FastFile (.ff) archive format and Zone files.
 
 - [FastFiles.md](FastFiles/FastFiles.md) - FastFile compression/decompression format, DB_Header structure
+- [PS3 Patch FastFile Research](FastFiles/PS3-Patch-Research.md) - Historical block, rawfile, and 1.12 patch observations
 - [Zone.md](FastFiles/Zone.md) - Zone file structure (header, asset pool, raw files, footer)
 - [AssetTypes.md](FastFiles/AssetTypes.md) - Complete asset type IDs for all platforms
 

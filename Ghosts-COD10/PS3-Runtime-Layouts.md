@@ -1,0 +1,54 @@
+# PS3 Runtime Layouts for 1.14 and 1.16
+
+The 1.14 collection labels the client array `Playerstate`. S63's 1.16 collection calls the same reported location `G_Client`. Both posts give the same bases and strides for the client and entity arrays. These are reported runtime observations. Neither thread establishes the internal type of every field. [1.14 addresses and structures](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/749813-114cc-addresses-offsets-scripts-assets-4.html) · [1.16 addresses and structures](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating.html)
+
+## Array layout
+
+For these two examples, an entry's address is the reported base plus the zero-based index multiplied by the stride.
+
+| Array | Reported base | Reported stride |
+| --- | --- | --- |
+| Player state or client | `0x00F44980` | `0x3700` |
+| `G_Entity` | `0x00E04980` | `0x280` |
+
+## Fields reported in both threads
+
+Offsets are measured from the start of a single array entry. The 1.14 source calls entity offset `0x1A8` an Int32 health field. The 1.16 collection labels its example at the same offset by its gameplay effect.
+
+| Array | Field | 1.14 offset | 1.16 offset |
+| --- | --- | --- | --- |
+| Client | Name | `0x309C` | `0x309C` |
+| Client | Score | `0x3150` | `0x3150` |
+| Client | Kills | `0x3153` | `0x3153` |
+| Client | Deaths | `0x3155` | `0x3155` |
+| Client | Assists | `0x3157` | `0x3157` |
+| Client | Team | `0x3063` | `0x3063` |
+| Entity | Origin | `0x138` | `0x138` |
+| Entity | Angles | `0x144` | `0x144` |
+| Entity | Model | `0x171` | `0x171` |
+| Entity | Health-related field | `0x1A8` | `0x1A8` |
+
+## Different access widths in the ammo examples
+
+The 1.14 post lists four-byte accesses. The 1.16 examples use two bytes at an offset two bytes higher in each case. On a big-endian PS3, that pattern is consistent with accessing the low half of the same four-byte slot. Treat it as a hypothesis until the two builds can be compared directly.
+
+| Field | 1.14 offset | 1.16 offset |
+| --- | --- | --- |
+| Primary ammo | `0x558` | `0x55A` |
+| Secondary ammo | `0x568` | `0x56A` |
+| Lethal ammo | `0x538` | `0x53A` |
+| Tactical ammo | `0x548` | `0x54A` |
+
+## Selected 1.16 symbols
+
+| Symbol | Address |
+| --- | --- |
+| `SetClientViewAngles` | `0x00231450` |
+| `R_RegisterDvars` | `0x00457070` |
+| `scrVmPub_t` | `0x013C3140` |
+| `G_FindConfigstringIndex` | `0x000321D0` |
+| `G_MaterialIndex` | `0x00032334` |
+| `G_CallSpawnEntity` | `0x0028AB00` |
+| `G_GetWeaponIndexForName` | `0x00294D34` |
+
+The separate 1.13 tutorial offers earlier context on finding the entity and client arrays. Its screenshots require sign-in. [Ghosts Tutorial Collection](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/744058-tutorial-collection-ghosts.html)

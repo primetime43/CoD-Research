@@ -24,6 +24,7 @@ Documentation for Call of Duty 4: Modern Warfare file formats, memory offsets, a
 - [MapEnts](FastFiles/Assets/MapEnts.md) - Map entities
 
 ### PS3
+- [Engine Symbols](PS3/Offsets/Engine-Symbols.md) - Community-reported rendering and configuration functions
 - [Client Offsets](PS3/Offsets/Clients.md) - Memory offsets for PS3 modding
 - [Sound List](PS3/Sounds.md) - Multiplayer sound references
 

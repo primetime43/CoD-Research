@@ -1,5 +1,6 @@
 - [< All Games](../)
 - [Home](/)
+- [PS3 Engine Symbols](PS3/Offsets/Engine-Symbols.md)
 
 - **FastFiles**
   - [Overview](FastFiles/FastFiles.md)
