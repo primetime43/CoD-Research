@@ -46,6 +46,26 @@ A 1.24 C++ thread gives the client base and stride in its `G_Client` helper. A l
 
 The C++ thread uses a three-float position at entity-relative offset `0x138`. This is a field offset from a single entity entry. [Position example](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/755639-124cscript-thread-2.html)
 
+## PS3 1.24 renderer and DVar symbols
+
+SC58's August 2013 list gives addresses and declarations for engine functions. A later PS3 discussion repeats several of the addresses, including `R_RegisterFont` and `Dvar_GetBool`. The posts leave the executable hash and region unspecified. [SC58's 1.24 list](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/681262-124-address-functions.html) · [Later PS3 discussion](https://nextgenupdate.com/forums/modern-warfare-3-questions-inquiries/936998-rpc-help.html)
+
+| Area | Symbol | Reported address |
+| --- | --- | --- |
+| Renderer | `R_AddCmdDrawText` | `0x00393640` |
+| Renderer | `R_AddCmdDrawTextWithEffects` | `0x003937C0` |
+| Renderer | `R_AddCmdDrawStretchPic` | `0x00392D78` |
+| Renderer | `R_RegisterFont` | `0x003808B8` |
+| Renderer | `R_NormalizedTextScale` | `0x003808F0` |
+| Client UI | `CL_DrawText` | `0x000D9490` |
+| Client UI | `UI_DrawLoadBar` | `0x0023A730` |
+| Asset lookup | `Material_RegisterHandle` | `0x0038B044` |
+| Configuration | `Dvar_GetBool` | `0x00291060` |
+| Configuration | `Dvar_GetInt` | `0x002910DC` |
+| Configuration | `Dvar_GetFloat` | `0x00291148` |
+
+The three DVar getters take the DVar name as a string. The posted `CL_DrawText` and `UI_DrawLoadBar` declarations take a `ScreenPlacement*` first. [SC58's published declarations](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/681262-124-address-functions.html)
+
 ## Separate DVar address collection
 
 The 2013 DVar thread lists configuration symbols and addresses. A reply identifies the table as Xbox 360. Its title update remains unspecified. These examples preserve one consecutive group for foliage audio. [MW3 Dvar Offsets](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/623217-mw3-dvar-offsets.html)

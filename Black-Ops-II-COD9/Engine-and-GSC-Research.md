@@ -1,5 +1,17 @@
 # Black Ops II Engine and GSC Research
 
+## PS3 title update 1.13 runtime references
+
+Choco's July 2013 post lists these bases for 1.13. The game entity and client strides match those in the later 1.18 post. The public page renders the end of the 1.13 HUD stride as an emoticon, so the exact stride cannot be read from that line. The source leaves the executable hash and region unspecified. [NextGenUpdate 1.13 HUD and entity addresses](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/672953-113-hud-elem-offsets-plus-some-extras.html)
+
+| Entry array | Reported base | Readable stride |
+| --- | --- | --- |
+| HUD element | `0x015D5300` | Unconfirmed |
+| Game entity | `0x016B4D2C` | `0x31C` |
+| Client | `0x0177BD30` | `0x5808` |
+
+The same post lists `G_LocalizedStringIndex` at `0x0027562C` and `G_SetModel` at `0x00276F4C`.
+
 ## PS3 title update 1.15 HUD observations
 
 FeverDEX's November 2013 example uses `0x015D8400` as its HUD pool base and clears `0x88` bytes for a new record. The `0x88` length agrees with the later 1.18 report's HUD stride, while the reported pool bases differ. The offsets below are those declared in the 1.15 example. [1.15 HUD element thread](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/697315-115-cexdex-hud-elem-menu-base.html)
@@ -96,6 +108,21 @@ Jewels and Natsu report separate `playerState` and server `client_s` arrays. The
 ### DVar record declaration
 
 A reply in the 1.19 thread posts a candidate `dvar_t` declaration. It places name and description pointers first, followed by hash, flags, type, and a modified flag. It then places the current, latched, and reset values in that order, followed by the value domain and a hash-chain link. The reply leaves member offsets and the sizes of `DvarValue` and `DvarLimits` unspecified, so this preserves the reported field order. [DVar structure discussion](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/784570-119-official-offset-thread-jewels-natsu-8.html)
+
+## PS3 campaign HUD in title update 1.19
+
+Black Panther's December 2014 report identifies the campaign executable as `t6_ps3f.self` and labels the list 1.19. It reports a `0x88`-byte HUD stride at a campaign pool base different from the multiplayer series above. The author marks the allocator identification as tentative. [NextGenUpdate 1.19 campaign addresses](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/786628-campaign-addresses-119a.html)
+
+| Reported label | Campaign address |
+| --- | --- |
+| `G_HudElems` | `0x011795E0` |
+| `G_LocalizedStringIndex` | `0x0025DCE4` |
+| `G_MaterialIndex` | `0x0025DFA8` |
+| `HEcmd_SetText` | `0x00211314` |
+| `Scr_ConstructMessageString` | `0x004425D8` |
+| Candidate `HudElem_Alloc` | `0x0020E540` |
+
+The posted enum assigns `0x1` to text, `0x4` to map name, `0x5` to game type, `0x6` to material, and `0xD` to waypoint. The declaration places the HUD element inside a wrapper with client, team, and archive fields. Its field order is a community declaration without independently verified byte offsets. [Campaign HUD declaration](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/786628-campaign-addresses-119a.html)
 
 ## PS3 compiled GSC in title update 1.02
 

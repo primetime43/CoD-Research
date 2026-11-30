@@ -4,6 +4,24 @@ Community-reported addresses and byte offsets from the opening post of seb5594's
 
 See also the [engine function list](Function-Addresses.md) and [multiplayer map names](Multiplayer-Map-Names.md).
 
+## Title update 1.14 HUD element pool
+
+iMCSx's July 2013 PS3 example indexes HUD records at `0x012E9858` with a `0xB4`-byte stride. The table records the labels and write widths in the posted helpers. The source leaves the executable hash and region unspecified. [NextGenUpdate 1.14 HUD example](https://nextgenupdate.com/forums/modern-warfare-2-mods-patches-tutorials/672537-release-hud-elements-stats-all-clients-1-14-a-2.html)
+
+| Field | Entry-relative offset | Representation in the example |
+| --- | --- | --- |
+| X and Y | `0x08`, `0x04` | 32-bit floats, in the order named by the helper |
+| Font scale | `0x14` | 32-bit float |
+| Font index | `0x28` | 32-bit unsigned value |
+| Relative alignment and alignment | `0x2C`, `0x30` | 32-bit unsigned values |
+| Color and glow color | `0x34`, `0x8C` | Packed 32-bit colors |
+| Width and height | `0x48`, `0x44` | 32-bit signed values |
+| Shader index | `0x4C` | 32-bit unsigned value |
+| Text index | `0x84` | 32-bit unsigned value |
+| Flags and client index | `0xA4`, `0xA8` | 32-bit values |
+
+The helper's type constants are `0` for null, `1` for text, and `6` for shader. Its alignment constants are `1` for left, `2` for right, and `5` for center. The allocator example starts at slot 50 when reset. That is the helper's chosen starting slot. [NextGenUpdate HUD constants and allocation example](https://nextgenupdate.com/forums/modern-warfare-2-mods-patches-tutorials/672537-release-hud-elements-stats-all-clients-1-14-a-2.html)
+
 ## Client and entity arrays
 
 For each array, the entry address is the base address plus the zero-based index multiplied by the entry size.

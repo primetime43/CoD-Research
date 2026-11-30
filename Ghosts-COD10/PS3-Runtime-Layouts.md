@@ -1,4 +1,4 @@
-# PS3 Runtime Layouts for 1.14 and 1.16
+# PS3 Runtime Layouts for 1.14 through 1.16
 
 The 1.14 collection labels the client array `Playerstate`. S63's 1.16 collection calls the same reported location `G_Client`. Both posts give the same bases and strides for the client and entity arrays. These are reported runtime observations. Neither thread establishes the internal type of every field. [1.14 addresses and structures](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/749813-114cc-addresses-offsets-scripts-assets-4.html) · [1.16 addresses and structures](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating.html)
 
@@ -60,6 +60,20 @@ Mango_Knife's 1.14 collection lists these symbols in its general address table. 
 The reported `SetClientViewAngles` address moved by `0x60` between the 1.14 and 1.16 tables, while the client and entity bases listed above stayed the same in the two reports.
 
 An older 1.07 community library names HUD helpers for movement, fading, font-scale changes, typewriter effects, and glow. Its public post supplies helper names such as `MoveOverTime`, `ChangeFontScaleOverTime`, and `SetGlowText`. The library and examples require sign-in. [Ghosts Multi-Use Library 1.07](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/716658-release-ghosts-multi-use-library-107a-3.html)
+
+## HUD and localization references in 1.15
+
+The 1.15 addresses thread credits OLDSCHOOLMODZ for a PS3 HUD example. The comparison below pairs those reported locations with the 1.16 references. The examples leave the executable hash and region unspecified. [1.15 HUD example](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/755402-115-addressesscripts-thread-2.html) · [1.16 addresses](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/786799-ghosts-addresses-c-stuff-116a.html)
+
+| Reported label | 1.15 | 1.16 |
+| --- | --- | --- |
+| HUD element pool | `0x00D88208` | `0x00D87C88` |
+| `level_locals_t` | `0x00DB6284` | `0x00DB5D04` |
+| `G_LocalizedStringIndex` | `0x00034448` | `0x00034348` |
+| `G_MaterialIndex` | `0x00032434` | `0x00032334` |
+| FPS display label | `0x0036D978` | `0x0036DB00` |
+
+From 1.15 to 1.16 the two reported data locations move down by `0x580`, and the localized string and material functions move down by `0x100`. The FPS address moves up by `0x188`. These values describe the listed entries.
 
 ## Selected 1.16 symbols
 
