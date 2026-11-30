@@ -1,6 +1,7 @@
 - [< All Games](../)
 - [Home](/)
 - [Console Command Names](Console-References.md)
+- [Multiplayer Map and Game-Type Identifiers](Multiplayer-Identifiers.md)
 - [HUD Text and Localized String Limits](HUD-String-Budget.md)
 - [PS3 Engine Symbols](PS3/Offsets/Engine-Symbols.md)
 

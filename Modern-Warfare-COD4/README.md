@@ -54,6 +54,7 @@ Documentation for Call of Duty 4: Modern Warfare file formats, memory offsets, a
 ## Resources
 
 - [Console Command Names](Console-References.md) - Render, filesystem, and console diagnostics
+- [Multiplayer Map and Game-Type Identifiers](Multiplayer-Identifiers.md) - Map IDs, loading screens, and stock game types
 - [HUD Text and Localized String Limits](HUD-String-Budget.md) - PC measurements and CoD4x runtime behavior
 
 - [codresearch.dev](https://codresearch.dev) - Community wiki
