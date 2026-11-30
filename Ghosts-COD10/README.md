@@ -25,6 +25,8 @@ Documentation on the IW6 FastFile (.ff) signed container format and Zone files.
 - [AssetTypes.md](FastFiles/AssetTypes.md) — IW6 PS3 asset type IDs (0x00–0x35)
 
 ### Assets
+
+- [Map Identifiers](Assets/Map-Names.md) - Internal multiplayer and Extinction map names
 Dumped asset references from Ghosts (animations, FX, materials, models, sounds, weapons,
 DVARs). See the [Assets](Assets/README.md) folder.
 

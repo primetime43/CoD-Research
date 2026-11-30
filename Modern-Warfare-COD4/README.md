@@ -53,5 +53,7 @@ Documentation for Call of Duty 4: Modern Warfare file formats, memory offsets, a
 
 ## Resources
 
+- [Console Command Names](Console-References.md) - Render, filesystem, and console diagnostics
+
 - [codresearch.dev](https://codresearch.dev) - Community wiki
 - [OpenAssetTools](https://github.com/Laupetin/OpenAssetTools) - Reference implementation

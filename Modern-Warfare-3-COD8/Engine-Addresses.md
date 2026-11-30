@@ -35,6 +35,17 @@ seb5594 opened the thread on July 5, 2014 with a 1.24 symbol list focused on HUD
 
 The author suggests that HUD allocation is part of `Gscr_NewHudElement` in MW2 and MW3. Treat this as a hypothesis to check against the two executables. The thread also includes examples of the type names in the function signatures, such as `scr_entref_t`, `hudelem_s`, and `game_hudelem_s`. [NextGenUpdate discussion](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/746029-some-addresses-124a-3.html)
 
+## PS3 client and entity arrays
+
+A 1.24 C++ thread gives the client base and stride in its `G_Client` helper. A later PS3 discussion reports the same values and shows an entity array with a different base and stride. In both examples, the stride is the distance between indexed entries in bytes. These are community-reported runtime locations. [1.24 C++ script thread](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/755639-124cscript-thread-2.html) · [PS3 address discussion](https://nextgenupdate.com/forums/modern-warfare-3-questions-inquiries/936998-rpc-help.html)
+
+| Array | Reported base | Entry stride |
+| --- | --- | --- |
+| `G_Client` | `0x0110A280` | `0x3980` |
+| `G_Entity` | `0x00FCA280` | `0x0280` |
+
+The C++ thread uses a three-float position at entity-relative offset `0x138`. This is a field offset from a single entity entry. [Position example](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/755639-124cscript-thread-2.html)
+
 ## Separate DVar address collection
 
 The 2013 DVar thread lists configuration symbols and addresses. A reply identifies the table as Xbox 360. Its title update remains unspecified. These examples preserve one consecutive group for foliage audio. [MW3 Dvar Offsets](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/623217-mw3-dvar-offsets.html)
