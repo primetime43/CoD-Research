@@ -4,14 +4,14 @@ CraigChrist8239's November 2013 partial dump links separate text inventories for
 
 | Asset group | Lines | Example identifier | Text inventory |
 | --- | --- | --- | --- |
-| Animations | 3,923 | `viewmodel_magnum_fire` | [Animation names](https://pastebin.com/raw/Tiigftx4) |
-| Models | 1,256 | `weapon_sc2010_gold` | [Model names](https://pastebin.com/raw/h34FHBn8) |
-| Materials and textures | 960 | `mtl_ovrd_0` | [Material and texture names](https://pastebin.com/raw/v7mPdYpw) |
-| Sounds | 11,661 | `action_denied` | [Sound names](https://pastebin.com/raw/Fhq7fqan) |
-| Weapons | 135 | `smoke_grenade_mp` | [Weapon names](https://pastebin.com/raw/c9ehyARv) |
-| Effects | 1,294 | `fx/misc/missing_fx` | [Effect names](https://pastebin.com/raw/4p9V4CFM) |
+| Animations | 3,923 | `viewmodel_magnum_fire` | [Animation names](Archives/Animation-Names.md) |
+| Models | 1,256 | `weapon_sc2010_gold` | [Model names](Archives/Model-Names.md) |
+| Materials and textures | 960 | `mtl_ovrd_0` | [Material and texture names](Archives/Material-and-Texture-Names.md) |
+| Sounds | 11,661 | `action_denied` | [Sound names](Archives/Sound-Names.md) |
+| Weapons | 135 | `smoke_grenade_mp` | [Weapon names](Archives/Weapon-Names.md) |
+| Effects | 1,294 | `fx/misc/missing_fx` | [Effect names](Archives/Effect-Names.md) |
 
-The same post links a declared DVar list with 990 `//Name:` rows. Each row is paired with a numeric type tag. It lists `bot_DifficultyDefault` with `0x6`, `r_dof_enable` with `0x0`, and `g_gametype` with `0x7`. Some names appear more than once, and the list gives no current or default values. [Declared DVar list](https://pastebin.com/raw/HP4AbNyL)
+The same post links a declared DVar list with 990 `//Name:` rows. Each row is paired with a numeric type tag. It lists `bot_DifficultyDefault` with `0x6`, `r_dof_enable` with `0x0`, and `g_gametype` with `0x7`. Some names appear more than once, and the list gives no current or default values. [Declared DVar list](Archives/Declared-DVar-List.md)
 
 ## Sound PAK observations
 

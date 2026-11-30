@@ -163,7 +163,7 @@ The string-table exporter writes literal commas between cell strings and a newli
 
 ## Multiplayer stats schema in TU15 and TU17
 
-CraigChrist8239's Se7enSins dump thread links two text exports of `ddl_mp/stats.ddl`, labeled TU15 and TU17. The exports annotate sizes and offsets in bits. The thread does not identify the executable hash or platform for each export. [Se7enSins dump thread](https://www.se7ensins.com/forums/threads/dumped-files.784155/) · [TU15 schema](https://pastebin.com/raw/ySKfSUKa) · [TU17 schema](https://pastebin.com/raw/RJaFP0h1)
+CraigChrist8239's Se7enSins dump thread links two text exports of `ddl_mp/stats.ddl`, labeled TU15 and TU17. The exports annotate sizes and offsets in bits. The thread does not identify the executable hash or platform for each export. [Se7enSins dump thread](https://www.se7ensins.com/forums/threads/dumped-files.784155/) · [TU15 schema](Archives/Multiplayer-Stats-Schema-TU15.md) · [TU17 schema](Archives/Multiplayer-Stats-Schema-TU17.md)
 
 | Schema entry | TU15 | TU17 |
 | --- | --- | --- |
@@ -173,7 +173,7 @@ CraigChrist8239's Se7enSins dump thread links two text exports of `ddl_mp/stats.
 | `playerstatsbymap` offset in bits | `0x11DAC` | `0x12416` |
 | `optionmarkedasold` array length | 80 elements | 100 elements |
 
-The game-type array begins at bit offset `0x8A26` in both versions. Its size grows by `0x66A` bits, the listed size of one `gametypestats_s` record. The following map-stats array starts exactly `0x66A` bits later in TU17. [TU15 schema](https://pastebin.com/raw/ySKfSUKa) · [TU17 schema](https://pastebin.com/raw/RJaFP0h1)
+The game-type array begins at bit offset `0x8A26` in both versions. Its size grows by `0x66A` bits, the listed size of one `gametypestats_s` record. The following map-stats array starts exactly `0x66A` bits later in TU17. [TU15 schema](Archives/Multiplayer-Stats-Schema-TU15.md) · [TU17 schema](Archives/Multiplayer-Stats-Schema-TU17.md)
 
 ## GSC and asset source index
 

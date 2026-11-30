@@ -1,6 +1,6 @@
 # Black Ops Xbox 360 DVar Dump
 
-jester's December 2010 Se7enSins post credits Anthony with a memory dump shared for Xbox 360 GPD research. The linked text contains 3,212 address-and-type headers, of which 3,211 have names. Named records typically have a description on the following line. The source leaves the title update, executable hash, and meaning of the address column unspecified. [Se7enSins DVar thread](https://www.se7ensins.com/forums/threads/call-of-duty-black-ops-every-dvar-w-descriptions.366908/) · [Archived dump](https://pastebin.com/raw/WJg51e6g)
+jester's December 2010 Se7enSins post credits Anthony with a memory dump shared for Xbox 360 GPD research. The linked text contains 3,212 address-and-type headers, of which 3,211 have names. Named records typically have a description on the following line. The source leaves the title update, executable hash, and meaning of the address column unspecified. [Se7enSins DVar thread](https://www.se7ensins.com/forums/threads/call-of-duty-black-ops-every-dvar-w-descriptions.366908/) · [Archived dump](Archives/Xbox-360-DVar-Dump-2010.md)
 
 | DVar | Reported address | Dump type label | Description |
 | --- | --- | --- | --- |
@@ -13,4 +13,4 @@ jester's December 2010 Se7enSins post credits Anthony with a memory dump shared 
 | `r_dof_enable` | `0x837477A0` | `BOOL` | Depth-of-field toggle |
 | `waypointDistScaleSmallest` | `0x8376BF40` | `FLOAT1` | Minimum waypoint distance scale |
 
-The table preserves the dump's type labels. For example, it classifies `cg_drawFPS` as `Dvar6` and `cg_drawFPSLabels` as `BOOL`. The text records descriptions and leaves current and default values unspecified. [Archived dump](https://pastebin.com/raw/WJg51e6g)
+The table preserves the dump's type labels. For example, it classifies `cg_drawFPS` as `Dvar6` and `cg_drawFPSLabels` as `BOOL`. The text records descriptions and leaves current and default values unspecified. [Archived dump](Archives/Xbox-360-DVar-Dump-2010.md)

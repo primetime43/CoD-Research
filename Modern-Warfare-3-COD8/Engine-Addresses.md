@@ -110,7 +110,7 @@ The opening post gives `0x8232E2C8` for `Dvar_GetBool`, which ZZ9 x iHaXoRZz als
 
 ## November 2011 DVar captures
 
-cabooose published distinct captures labeled `default` and `default_mp`. Each record carries a name, flags, type, a latched marker, and a captured value. The post leaves the exact title update and media ID unspecified. The `default` text advertises 1,632 entries and contains 1,629 lines beginning with `Name:`. The `default_mp` text advertises 1,892 entries and contains 1,892 such lines. The source leaves the reason for the difference unspecified. [Se7enSins DVar dump](https://www.se7ensins.com/forums/threads/modern-warfare-3-dvar-dump-full-info.602859/) · [default capture](https://pastebin.com/raw/wLAx58z2) · [default_mp capture](https://pastebin.com/raw/b2ByEQMj)
+cabooose published distinct captures labeled `default` and `default_mp`. Each record carries a name, flags, type, a latched marker, and a captured value. The post leaves the exact title update and media ID unspecified. The `default` text advertises 1,632 entries and contains 1,629 lines beginning with `Name:`. The `default_mp` text advertises 1,892 entries and contains 1,892 such lines. The source leaves the reason for the difference unspecified. [Se7enSins DVar dump](https://www.se7ensins.com/forums/threads/modern-warfare-3-dvar-dump-full-info.602859/) · [default capture](Archives/DVar-Dump-Default.md) · [default_mp capture](Archives/DVar-Dump-Default-MP.md)
 
 | Name | Type | Flags | Latched | `default` value | `default_mp` value |
 | --- | --- | --- | --- | --- | --- |

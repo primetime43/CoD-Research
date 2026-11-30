@@ -20,7 +20,7 @@ The Xbox 360 dump labels `cg_ScoresPing_LowColor` as `Enum` and the older typed 
 
 ### Typed runtime dump
 
-Red-EyeX32's 2014 DVar editor thread links a text dump that records a runtime address, name, type, captured value, and description for each entry. Version 1.1.0.0 of the tool corrected its string-value reading and changed the export formatting. The dump is a separate source from the community DVar list below. Its exact title update and executable are unspecified. [DVar editor release](https://nextgenupdate.com/forums/world-at-war-mods-patches-tutorials/728402-release-red-eyex32-world-war-dvar-editor-2.html) · [Typed DVar dump](https://pastebin.com/vmrbw6Kg)
+Red-EyeX32's 2014 DVar editor thread links a text dump that records a runtime address, name, type, captured value, and description for each entry. Version 1.1.0.0 of the tool corrected its string-value reading and changed the export formatting. The dump is a separate source from the community DVar list below. Its exact title update and executable are unspecified. [DVar editor release](https://nextgenupdate.com/forums/world-at-war-mods-patches-tutorials/728402-release-red-eyex32-world-war-dvar-editor-2.html) · [Typed DVar dump](Archives/Typed-Runtime-DVar-Dump.md)
 
 | DVar | Reported address | Exported type | Captured value |
 | --- | --- | --- | --- |
