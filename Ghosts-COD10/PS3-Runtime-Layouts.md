@@ -87,6 +87,32 @@ From 1.15 to 1.16 the two reported data locations move down by `0x580`, and the 
 | `G_CallSpawnEntity` | `0x0028AB00` |
 | `G_GetWeaponIndexForName` | `0x00294D34` |
 
+### Script VM value and field access
+
+S63's 1.16 list gives separate entry points to retrieve script arguments and push values. Its field-access list distinguishes generic, entity, and object fields. These are reported native symbols. The post leaves their signatures and the full VM layout unspecified. [NextGenUpdate 1.16 script VM symbols](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating-1.html)
+
+| Value | Getter and address | Push function and address |
+| --- | --- | --- |
+| Integer | `Scr_GetInt` `0x002E7328` | `Scr_AddInt` `0x002E8AE8` |
+| Float | `Scr_GetFloat` `0x002E75F0` | `Scr_AddFloat` `0x002E8BE4` |
+| String | `Scr_GetString` `0x002E7A74` | `Scr_AddString` `0x002E91EC` |
+| Constant string | `Scr_GetConstString` `0x002E773C` | `Scr_AddConstString` `0x002E93FC` |
+| Vector | `Scr_GetVector` `0x002E7F4C` | `Scr_AddVector` `0x002E952C` |
+
+The post lists `Scr_GetNumParam` at `0x002E89DC`, `Scr_GetGenericField` at `0x0028B1F8`, `Scr_GetEntityField` at `0x0028B3EC`, and `Scr_GetObjectField` at `0x0028B508`. Its array examples distinguish retrieving an object array (`Scr_GetObjectArray` at `0x002E8414`) from reading an array's size (`GetArraySize` at `0x002DCF84`). [NextGenUpdate 1.16 script VM symbols](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating-1.html)
+
+### Typed DVar reads
+
+The 1.16 helpers call the function labeled `Dvar_FindVar` at `0x0050A63C` with a name string. The examples use the returned record address and start reading its value at `+0x0C`. Their interpretations of that same location depend on the type. The helpers leave the rest of the record layout unspecified. [NextGenUpdate 1.16 DVar helpers](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating-1.html)
+
+| Type | Read shown at `+0x0C` |
+| --- | --- |
+| Boolean | One byte converted to Boolean |
+| Integer | One signed 32-bit value |
+| Float | One 32-bit float |
+| Vector | Consecutive 32-bit floats, with a caller-supplied count |
+| String | A 32-bit pointer followed to the string |
+
 ### HUD element records in 1.16
 
 The 1.16 collections by S63 and Advancer report the HUD pool at `0x00D87C88` and the localized-string lookup at `0x00034348`. S63's helpers index the pool with a stride of `0xB8` and describe the following entry-relative fields. The published declarations and accesses are community observations. [S63's 1.16 HUD declaration](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/901435-ghosts-offsets-addresses-collection-116updating.html) · [Advancer's 1.16 address table](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/786799-ghosts-addresses-c-stuff-116a.html)
