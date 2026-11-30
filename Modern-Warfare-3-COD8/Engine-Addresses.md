@@ -59,3 +59,31 @@ The 2013 DVar thread lists configuration symbols and addresses. A reply identifi
 | `bg_foliagesnd_resetinterval` | `0x83777144` |
 
 The reported addresses in this group are `0x44` bytes apart. The spacing alone does not establish the size of a general DVar record.
+
+## Xbox 360 TU24 engine addresses
+
+XeCrout's October 2018 Se7enSins thread labels this collection MW3 TU24. The opening post gives the renderer, asset-index, and HUD addresses below. It leaves the media ID and executable hash unspecified. [Se7enSins MW3 TU24 collection](https://www.se7ensins.com/forums/threads/sv-dvar-get-bool-dvar-get-string-mw3-tu24-updated-offsets-add-yours.1736560/)
+
+| Subsystem | Symbol | Reported address |
+| --- | --- | --- |
+| Renderer | `R_AddCmdDrawText_t` | `0x8241F9E0` |
+| Renderer | `R_AddCmdDrawStretchPic_t` | `0x8241F288` |
+| Renderer | `R_AddCmdDrawTextEff_t` | `0x824203E8` |
+| Renderer | `CL_DrawText` | `0x82174C78` |
+| Asset lookup | `G_LocalizedStringIndex` | `0x8226E0A0` |
+| Asset lookup | `G_MaterialIndex` | `0x8226E180` |
+| HUD lifecycle | `HudElem_Alloc` | `0x8223D260` |
+| HUD lifecycle | `HudElem_ClearTypeSettings` | `0x8223D148` |
+| HUD lifecycle | `HudElem_ClientDisconnect` | `0x8223D3C8` |
+| HUD lifecycle | `HudElem_DestroyAll` | `0x8223D428` |
+| HUD lifecycle | `HudElem_Free` | `0x8214CCB8` |
+| HUD lifecycle | `HudElem_SetDefaults` | `0x8223D198` |
+
+### Conflicting DVar accessor reports
+
+The opening post gives `0x8232E2C8` for `Dvar_GetBool`, which ZZ9 x iHaXoRZz also lists alongside `Dvar_GetString` at `0x8232E488`. tekcoR gives a different address for each accessor. The thread leaves the reason for the difference unresolved. [Se7enSins MW3 TU24 discussion](https://www.se7ensins.com/forums/threads/sv-dvar-get-bool-dvar-get-string-mw3-tu24-updated-offsets-add-yours.1736560/)
+
+| Symbol | XeCrout / ZZ9 x iHaXoRZz | tekcoR |
+| --- | --- | --- |
+| `Dvar_GetBool` | `0x8232E2C8` | `0x82544AE0` |
+| `Dvar_GetString` | `0x8232E488` | `0x825486F0` |

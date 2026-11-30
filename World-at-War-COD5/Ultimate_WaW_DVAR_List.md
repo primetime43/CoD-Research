@@ -2,6 +2,22 @@ Credits: https://www.thetechgame.com/Archives/t=3520623/ultimate-world-at-war-dv
 
 # Ultimate World at War DVAR List
 
+### Xbox 360 executable dump
+
+Nexus's August 2026 dump identifies the Xbox 360 executable as `default.xex`, with MD5 `2ea5ff7ac81b0bf83fb56927180ded41` and image base `0x82000000`. It contains 1,418 entries. Each listed address identifies a global that holds a `dvar_t*`. The post gives the type label for each entry and leaves the title update, region, and current values unspecified. Match the executable hash when comparing addresses. [Se7enSins Xbox 360 DVar dump](https://www.se7ensins.com/forums/threads/cod-world-at-war-xbox-360-dvar-dump.1927957/)
+
+| DVar | Dump type label | Pointer global |
+| --- | --- | --- |
+| `r_dof_enable` | `Bool` | `0x84E4B1D0` |
+| `r_glow` | `Bool` | `0x84E4B16C` |
+| `r_reviveFX_motionblurWeight` | `Float` | `0x84E4AF98` |
+| `sc_offscreenCasterLodScale` | `Float` | `0x84E4B1AC` |
+| `snd_distanceLpf` | `Float` | `0x84A66844` |
+| `waypointDistScaleSmallest` | `Float` | `0x824EF52C` |
+| `cg_ScoresPing_LowColor` | `Enum` | `0x844DDD00` |
+
+The Xbox 360 dump labels `cg_ScoresPing_LowColor` as `Enum` and the older typed runtime dump below labels it `DVAR_TYPE_COLOR`. The reason for the difference remains unverified.
+
 ### Typed runtime dump
 
 Red-EyeX32's 2014 DVar editor thread links a text dump that records a runtime address, name, type, captured value, and description for each entry. Version 1.1.0.0 of the tool corrected its string-value reading and changed the export formatting. The dump is a separate source from the community DVar list below. Its exact title update and executable are unspecified. [DVar editor release](https://nextgenupdate.com/forums/world-at-war-mods-patches-tutorials/728402-release-red-eyex32-world-war-dvar-editor-2.html) · [Typed DVar dump](https://pastebin.com/vmrbw6Kg)

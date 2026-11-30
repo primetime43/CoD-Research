@@ -57,7 +57,7 @@ custom-server implementation.
   tasks, storage, stats, matchmaking, invites, and peer-network transitions
 
 ### Other
-- [Ultimate_WaW_DVAR_List.md](Ultimate_WaW_DVAR_List.md) - Comprehensive list of DVars
+- [Ultimate_WaW_DVAR_List.md](Ultimate_WaW_DVAR_List.md) - Community DVar lists and a hash-identified Xbox 360 dump
 - [Zombies Map Identifiers](Zombies-Map-Identifiers.md) - Internal map names used by scripts and server rotations
 - [Weapon Identifiers](Weapon-Identifiers.md) - Multiplayer and Zombies weapon strings from community scripts
 
