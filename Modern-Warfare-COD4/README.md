@@ -54,6 +54,7 @@ Documentation for Call of Duty 4: Modern Warfare file formats, memory offsets, a
 ## Resources
 
 - [Console Command Names](Console-References.md) - Render, filesystem, and console diagnostics
+- [HUD Text and Localized String Limits](HUD-String-Budget.md) - PC measurements and CoD4x runtime behavior
 
 - [codresearch.dev](https://codresearch.dev) - Community wiki
 - [OpenAssetTools](https://github.com/Laupetin/OpenAssetTools) - Reference implementation

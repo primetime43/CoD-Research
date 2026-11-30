@@ -1,5 +1,35 @@
 # Black Ops II Engine and GSC Research
 
+## PS3 title update 1.18 runtime references
+
+Shark's 1.18 collection and its examples give the runtime locations below. The client base and stride, entity base, and HUD pool address match the community 1.19 reports later on this page. The entity and HUD strides shown here come from the 1.18 source. [1.18 Address & Script Thread](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/735504-black-ops-2-address-script-thread-118a-2.html)
+
+| Entry array | Base reported for 1.18 | Entry stride |
+| --- | --- | --- |
+| Client or player state | `0x01780F28` | `0x5808` |
+| Game entity | `0x016B9F20` | `0x31C` |
+| HUD element | `0x015DDB00` | `0x88` |
+
+| Client field | Offset | Representation reported for 1.18 |
+| --- | --- | --- |
+| Origin | `0x28` | Three floats |
+| Velocity | `0x34` | Three floats |
+| Current weapon | `0x1B8` | Int32 |
+| Viewmodel | `0x54F4` | Int32 |
+| Team | `0x5504` | Int32 |
+| Player name | `0x5544` | String |
+| Alive indicator | `0x55D0` | Int32 |
+| View angles | `0x56BC` | Three floats |
+
+The 1.19 table calls `0x5507` the team offset. The 1.18 example reads a 32-bit value starting at `0x5504`. For a big-endian word, `0x5507` is its least significant byte. That is consistent with the reports describing different access widths to the same field. A matching binary or memory capture is needed to establish that relationship.
+
+Some reported function addresses differ even when the array bases agree. Both functions below are reported `0x1A0` bytes lower in the 1.19 collection than in the 1.18 collection. [1.18 address list](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/735504-black-ops-2-address-script-thread-118a-2.html) · [1.19 address list](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/784570-119-official-offset-thread-jewels-natsu-11.html)
+
+| Symbol | 1.18 address | 1.19 address |
+| --- | --- | --- |
+| `G_AddEvent` | `0x00279950` | `0x002797B0` |
+| `G_ModelIndex` | `0x00276180` | `0x00275FE0` |
+
 ## Title update 1.19 engine symbols
 
 S63's December 2016 collection groups function addresses, client data, and stats. This table preserves selected engine symbols. The source does not specify a region or executable hash. Verify the target executable before treating a listed address as portable. [1.19 Offsets and Addresses Collection](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/935507-black-ops-2-offsets-addresses-collection-119updating.html)
@@ -43,6 +73,10 @@ Jewels and Natsu report separate `playerState` and server `client_s` arrays. The
 | Team | `0x5507` |
 | Alive field | `0x55D0` |
 | Angles | `0x56BC` |
+
+### DVar record declaration
+
+A reply in the 1.19 thread posts a candidate `dvar_t` declaration. It places name and description pointers first, followed by hash, flags, type, and a modified flag. It then places the current, latched, and reset values in that order, followed by the value domain and a hash-chain link. The reply leaves member offsets and the sizes of `DvarValue` and `DvarLimits` unspecified, so this preserves the reported field order. [DVar structure discussion](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/784570-119-official-offset-thread-jewels-natsu-8.html)
 
 ## PS3 compiled GSC in title update 1.02
 
