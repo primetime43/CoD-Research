@@ -105,6 +105,20 @@ The example script download requires sign-in. See [FastFiles](FastFiles.md) for 
 
 xensik's gsc-tool describes T6 compiled scripts as a single script-object buffer. Its filename convention uses `.gsc` for server scripts and `.csc` for client scripts. Its compiler and decompiler support T6 on PC, PS3, Xbox 360, and Wii U. This gives a public implementation to compare with the 2012 header proposal for a matching game sample. [gsc-tool formats and supported platforms](https://github.com/xensik/gsc-tool#file-format)
 
+## Xbox 360 TU5 and TU6 addresses
+
+XeGuTu's two Se7enSins posts give these reported addresses for TU5 and TU6. Both threads are tagged Xbox 360 and leave the executable hash and media ID unspecified. [TU5 address list](https://www.se7ensins.com/forums/threads/release-bo2-offsets-tu5.842940/) · [TU6 address list](https://www.se7ensins.com/forums/threads/release-bo2-offsets-tu6.865829/)
+
+| Symbol or source label | TU5 | TU6 |
+| --- | --- | --- |
+| `playerState_t` | `0x833518C0` | `0x834F7898` |
+| `Key_IsDown` | `0x82BC04A0` | `0x82BE0B50` |
+| `G_GetWeaponIndexForName` | `0x82393210` | `0x823A54C8` |
+| `BG_GetViewmodelWeaponIndex` | `0x8267C9E8` | `0x826933D8` |
+| `Dvar_GetBool_t` | `0x824754E0` | `0x82489A50` |
+
+Both lists give four consecutive player-score locations spaced by `0x57F8` bytes. The first location is `0x834D94D0` in TU5 and `0x834FCE60` in TU6. This is the spacing between reported score locations. The sources do not establish a complete client or player-state record layout.
+
 ## Xbox 360 TU18 script and string-table exports
 
 CraigChrist8239's Se7enSins release documents an Xbox 360 TU18 tool with support for server GSC and client CSC. Its example uses `maps/mp/gametypes/_clientids.gsc` for multiplayer and `maps/mp/gametypes_zm/_clientids.gsc` for Zombies. [Se7enSins Black Ops II Tesseract release](https://www.se7ensins.com/forums/threads/the-tesseract-for-bo2-v2-0-now-open-source.1197876/)

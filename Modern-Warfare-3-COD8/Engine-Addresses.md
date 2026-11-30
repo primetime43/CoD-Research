@@ -87,3 +87,18 @@ The opening post gives `0x8232E2C8` for `Dvar_GetBool`, which ZZ9 x iHaXoRZz als
 | --- | --- | --- |
 | `Dvar_GetBool` | `0x8232E2C8` | `0x82544AE0` |
 | `Dvar_GetString` | `0x8232E488` | `0x825486F0` |
+
+## November 2011 DVar captures
+
+cabooose published distinct captures labeled `default` and `default_mp`. Each record carries a name, flags, type, a latched marker, and a captured value. The post leaves the exact title update and media ID unspecified. The `default` text advertises 1,632 entries and contains 1,629 lines beginning with `Name:`. The `default_mp` text advertises 1,892 entries and contains 1,892 such lines. The source leaves the reason for the difference unspecified. [Se7enSins DVar dump](https://www.se7ensins.com/forums/threads/modern-warfare-3-dvar-dump-full-info.602859/) · [default capture](https://pastebin.com/raw/wLAx58z2) · [default_mp capture](https://pastebin.com/raw/b2ByEQMj)
+
+| Name | Type | Flags | Latched | `default` value | `default_mp` value |
+| --- | --- | --- | --- | --- | --- |
+| `com_maxfps` | Int | `0x0000` | False | `60` | `60` |
+| `cg_drawFPS` | Enum | `0x0000` | False | `0` | `0` |
+| `r_dof_enable` | Bool | `0x0000` | False | True | True |
+| `wideScreen` | Bool | `0x2000` | True | False | False |
+| `g_gametype` | String | `0x0482` | False | — | `war` |
+| `ui_mapname` | String | `0x0000` | False | — | `mp_seatown` |
+
+The map and mode values describe the multiplayer capture. The dump keeps the type separate from the value representation, so a displayed zero can be an enum value.

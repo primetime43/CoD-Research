@@ -61,3 +61,20 @@ IgFilmsV2's February 2024 list supplies these names and values. Its title update
 | `cg_drawScriptUsage` | `0` | Script usage diagnostics |
 | `cg_drawSnapshot` | `0` | Snapshot diagnostics |
 | `cg_drawStatsSource` | `0` | Stats source display |
+
+## DVar record declaration
+
+CraigChrist8239's July 2012 Xbox 360 header describes `dvar_s` with the name pointer, flags, type, and modified flag first. It then gives three `DvarValue` unions in current, latched, and reset order, followed by a `DvarLimits` union and a next pointer. The published TU8 source repeats this member order and the same type enum. These sources supply C declarations. A matching build or compiler layout is needed to confirm byte offsets and padding. [Se7enSins Dvar.h thread](https://www.se7ensins.com/forums/threads/release-dvar-h.748522/) · [Original header](https://pastebin.com/raw/gE1EU6dT) · [TU8 header](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Modern-Warfare-2/blob/master/Dvar.h)
+
+| Type code | Label in the declarations |
+| --- | --- |
+| `0x00` | Bool |
+| `0x01` | Float |
+| `0x02`–`0x04` | Vec2, Vec3, Vec4 |
+| `0x05` | Int |
+| `0x06` | Enum |
+| `0x07` | String |
+| `0x08` | Color |
+| `0x09` | DevTweak |
+
+The 2012 header lists `Dvar_GetString` at `0x8229F0A0` and leaves its title update unspecified. The TU8 address listed above is `0x8229F118`, `0x78` bytes higher. The later use of the same declaration does not establish that its associated addresses carry across builds. [Original header](https://pastebin.com/raw/gE1EU6dT) · [TU8 DVar source](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Modern-Warfare-2/blob/master/Dvar.cpp)

@@ -44,6 +44,21 @@ The map IDs come from a February 2012 transcription of `mp/basemaps.arena`. That
 
 Within the reported series, the map locations are `0xA78` bytes apart. Relative to each map location, the preview is at `+0x2B0` and the description at `+0x339`. These distances are derived from the listed addresses.
 
+## Downloadable map identifiers
+
+Two May 2012 Se7enSins posts record early map names. iHc James lists three strings that match later entries in the IW5 map-vote script. An Xbox 360-tagged post by coder records three additional stems under both Survival and Multiplayer. Xbox Wire identifies the five maps in Collection 4 for Xbox 360 on September 6, 2012. The released identifiers below come from the IW5 map-vote configuration. [Early DLC names](https://www.se7ensins.com/forums/threads/unreleased-dlc-map-names.716319/) · [Xbox 360 preview stems](https://www.se7ensins.com/forums/threads/unreleased-map-names-description-so-mp.721749/) · [IW5 map-vote configuration](https://github.com/bblack16/plutonium-waypoints/blob/main/iw5/scripts/bb_settings.gsc) · [Xbox Wire Collection 4 announcement](https://news.xbox.com/en-us/2012/09/06/cod-mw3-collection-4-final-assault/)
+
+| Display name | Released map ID | Forum string |
+| --- | --- | --- |
+| Boardwalk | `mp_boardwalk` | `mp_boardwalk` |
+| Decommission | `mp_shipbreaker` | `shipbreaker` |
+| Gulch | `mp_moab` | `mp_moab` |
+| Offshore | `mp_roughneck` | `roughneck` |
+| Parish | `mp_nola` | `mp_nola` |
+| Terminal | `mp_terminal_cls` | `terminal` |
+
+Terminal is outside the five-map Collection 4 list. The posts also mention `mp_theater`, `mp_super8`, and `burn`. Those strings remain unmatched in the cited release references. [Early DLC names](https://www.se7ensins.com/forums/threads/unreleased-dlc-map-names.716319/) · [Xbox 360 preview stems](https://www.se7ensins.com/forums/threads/unreleased-map-names-description-so-mp.721749/) · [Xbox Wire Collection 4 announcement](https://news.xbox.com/en-us/2012/09/06/cod-mw3-collection-4-final-assault/)
+
 ## Per-map model identifiers
 
 A separate community inventory groups model asset names by map. These samples show the spelling used in the inventory. The lists describe asset names and leave placement and build coverage unspecified. [All Models for MW3 Multiplayer (By Map)](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/688443-all-models-mw3-multiplayer-map-1.html)
