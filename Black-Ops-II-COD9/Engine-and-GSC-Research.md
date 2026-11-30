@@ -120,6 +120,20 @@ The published runtime declarations and exporter give two ways to recognize the t
 
 The string-table exporter writes literal commas between cell strings and a newline after each row. Its loop does not escape cell content, so commas or line breaks in a value can make the text ambiguous. [String-table exporter](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Black-Ops-2/blob/master/db_registry.c)
 
+## Multiplayer stats schema in TU15 and TU17
+
+CraigChrist8239's Se7enSins dump thread links two text exports of `ddl_mp/stats.ddl`, labeled TU15 and TU17. The exports annotate sizes and offsets in bits. The thread does not identify the executable hash or platform for each export. [Se7enSins dump thread](https://www.se7ensins.com/forums/threads/dumped-files.784155/) · [TU15 schema](https://pastebin.com/raw/ySKfSUKa) · [TU17 schema](https://pastebin.com/raw/RJaFP0h1)
+
+| Schema entry | TU15 | TU17 |
+| --- | --- | --- |
+| Final entry of `gametypes_e` | `oneflag = 22` | `hconeflag = 23`, after `oneflag = 22` |
+| `root` size in bits | `0x5FAE2` | `0x6068C` |
+| `playerstatsbygametype` size in bits | `0x9386` | `0x99F0` |
+| `playerstatsbymap` offset in bits | `0x11DAC` | `0x12416` |
+| `optionmarkedasold` array length | 80 elements | 100 elements |
+
+The game-type array begins at bit offset `0x8A26` in both versions. Its size grows by `0x66A` bits, the listed size of one `gametypestats_s` record. The following map-stats array starts exactly `0x66A` bits later in TU17. [TU15 schema](https://pastebin.com/raw/ySKfSUKa) · [TU17 schema](https://pastebin.com/raw/RJaFP0h1)
+
 ## GSC and asset source index
 
 The public Managed Code List records script-level function names. For local scripts, it identifies the following math and vector groups. These are script entry points rather than native function addresses. [Managed Code List](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/763318-gsc-managed-code-list-7.html)
