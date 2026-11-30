@@ -1,5 +1,24 @@
 # MW2 Xbox 360 Engine and DVar Research
 
+## GSC builtin registration list
+
+CraigChrist8239's March 2010 Se7enSins collection lists builtins registered by the Xbox 360 XEX. Each row gives the script name, its native handler address, and a `DevOnly` flag. The post discusses TU6 and TU7 elsewhere and leaves the builtin table's exact executable and title update unspecified. The engine addresses in the next section come from a separate TU8 collection. [Se7enSins MW2 Managed Code List](https://www.se7ensins.com/forums/threads/managed-code-list.178815/)
+
+| Builtin | Reported handler | `DevOnly` |
+| --- | --- | --- |
+| `print` | `0x8223F7F0` | `0x01` |
+| `println` | `0x8223F868` | `0x01` |
+| `isdefined` | `0x8223FC78` | `0x00` |
+| `getdvar` | `0x82240180` | `0x00` |
+| `getdvarint` | `0x82240208` | `0x00` |
+| `getdvarfloat` | `0x82240298` | `0x00` |
+| `newhudelem` | `0x8222B7B0` | `0x00` |
+| `newclienthudelem` | `0x8222B800` | `0x00` |
+| `newteamhudelem` | `0x8222B878` | `0x00` |
+| `settext` | `0x8222B9F0` | `0x00` |
+| `setshader` | `0x8222BB88` | `0x00` |
+| `changefontscaleovertime` | `0x8222C658` | `0x00` |
+
 ## TU8 engine symbols
 
 DArK x1337HaX's May 2013 TU8 collection includes the following absolute addresses in its C++ examples. It leaves the media ID and executable hash unspecified. CraigChrist8239's Xbox 360 TU8 source independently declares `Dvar_GetString` at the same address, taking a DVar name and returning a character pointer. [Se7enSins TU8 Managed Code List](https://www.se7ensins.com/forums/threads/tu8-managed-code-list-post-codes-sources-here-c-and-c.922574/) · [TU8 DVar source](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Modern-Warfare-2/blob/master/Dvar.cpp)
@@ -18,6 +37,16 @@ DArK x1337HaX's May 2013 TU8 collection includes the following absolute addresse
 | Script VM | `Scr_GetInt` | `0x8224B6E8` |
 
 The TU8 example queries `ui_mapname` and `ui_gametype` by name through `Dvar_GetString`. Its HUD example stores the result of `G_LocalizedStringIndex` in the element's text field. [Se7enSins TU8 examples](https://www.se7ensins.com/forums/threads/tu8-managed-code-list-post-codes-sources-here-c-and-c.922574/)
+
+## Multiplayer perk identifiers
+
+The Managed Code List links to CraigChrist8239's separate inventory of strings extracted from `common_mp.ff`. The perk section includes the names below. The inventory leaves the exact platform and title update unspecified, and a string in the dump only establishes that the name was present in the extracted data. [Se7enSins weapon and perk names](https://www.se7ensins.com/forums/threads/all-weapon-and-perk-names.175969/)
+
+| Example strings from the perk inventory |
+| --- |
+| `specialty_marathon`, `specialty_lightweight`, `specialty_scavenger`, `specialty_coldblooded` |
+| `specialty_extendedmelee`, `specialty_fastsprintrecovery`, `specialty_fastreload`, `specialty_bulletpenetration` |
+| `specialty_gpsjammer`, `specialty_grenadepulldeath`, `specialty_automantle`, `specialty_spygame` |
 
 ## Diagnostic DVars from a separate Xbox 360 listing
 

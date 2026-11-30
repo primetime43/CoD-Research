@@ -31,7 +31,7 @@ Documentation on the FastFile (.ff) archive format and Zone files.
 
 ### Xbox 360
 
-- [Engine and DVar research](Xbox-360-Research.md) - TU8 engine symbols and a separate diagnostic DVar listing
+- [Engine and DVar research](Xbox-360-Research.md) - GSC builtin registrations, TU8 engine symbols, and diagnostic DVars
 
 ### Key MW2 Differences from CoD4/WaW
 

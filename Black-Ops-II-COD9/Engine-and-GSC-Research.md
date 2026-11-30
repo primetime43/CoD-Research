@@ -109,6 +109,8 @@ xensik's gsc-tool describes T6 compiled scripts as a single script-object buffer
 
 CraigChrist8239's Se7enSins release documents an Xbox 360 TU18 tool with support for server GSC and client CSC. Its example uses `maps/mp/gametypes/_clientids.gsc` for multiplayer and `maps/mp/gametypes_zm/_clientids.gsc` for Zombies. [Se7enSins Black Ops II Tesseract release](https://www.se7ensins.com/forums/threads/the-tesseract-for-bo2-v2-0-now-open-source.1197876/)
 
+The companion console compiler announcement credits dtx12's PC compiler and describes converting its 16-bit and 32-bit values to big-endian for Xbox 360 and PS3. The compiler also asks for the original in-game script path, which the author describes as the name scripts use to refer to it. [Se7enSins Console GSC Compiler](https://www.se7ensins.com/forums/threads/console-gsc-compiler.1197873/)
+
 The published runtime declarations and exporter give two ways to recognize the tool's output. [Runtime declarations](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Black-Ops-2/blob/master/db_registry.h) · [Export functions](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Black-Ops-2/blob/master/db_registry.c)
 
 | Export | Runtime fields | Export behavior |
