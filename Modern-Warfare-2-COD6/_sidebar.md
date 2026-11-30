@@ -11,3 +11,6 @@
   - [Memory Offsets](PS3/Memory-Offsets.md)
   - [Multiplayer Map Names](PS3/Multiplayer-Map-Names.md)
   - [Multiplayer Weapon Identifiers](PS3/Weapon-Identifiers.md)
+
+- **Xbox 360**
+  - [Engine and DVar Research](Xbox-360-Research.md)

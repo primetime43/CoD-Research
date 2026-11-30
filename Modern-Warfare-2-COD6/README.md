@@ -29,6 +29,10 @@ Documentation on the FastFile (.ff) archive format and Zone files.
 - [Multiplayer map names](PS3/Multiplayer-Map-Names.md) - Map-name fragments used by the NextGenUpdate collection's PS3 lookup
 - [Multiplayer weapon identifiers](PS3/Weapon-Identifiers.md) - 1,166 names and values from the PS3 collection's enum
 
+### Xbox 360
+
+- [Engine and DVar research](Xbox-360-Research.md) - TU8 engine symbols and a separate diagnostic DVar listing
+
 ### Key MW2 Differences from CoD4/WaW
 
 | Feature | CoD4/WaW | MW2 |

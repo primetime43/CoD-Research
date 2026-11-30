@@ -105,6 +105,19 @@ The example script download requires sign-in. See [FastFiles](FastFiles.md) for 
 
 xensik's gsc-tool describes T6 compiled scripts as a single script-object buffer. Its filename convention uses `.gsc` for server scripts and `.csc` for client scripts. Its compiler and decompiler support T6 on PC, PS3, Xbox 360, and Wii U. This gives a public implementation to compare with the 2012 header proposal for a matching game sample. [gsc-tool formats and supported platforms](https://github.com/xensik/gsc-tool#file-format)
 
+## Xbox 360 TU18 script and string-table exports
+
+CraigChrist8239's Se7enSins release documents an Xbox 360 TU18 tool with support for server GSC and client CSC. Its example uses `maps/mp/gametypes/_clientids.gsc` for multiplayer and `maps/mp/gametypes_zm/_clientids.gsc` for Zombies. [Se7enSins Black Ops II Tesseract release](https://www.se7ensins.com/forums/threads/the-tesseract-for-bo2-v2-0-now-open-source.1197876/)
+
+The published runtime declarations and exporter give two ways to recognize the tool's output. [Runtime declarations](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Black-Ops-2/blob/master/db_registry.h) · [Export functions](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Black-Ops-2/blob/master/db_registry.c)
+
+| Export | Runtime fields | Export behavior |
+| --- | --- | --- |
+| Script object | `ScriptParseTree` holds `name`, `len`, and `buffer` | Writes exactly `len` bytes from a non-null buffer |
+| String table | `StringTable` holds column and row counts, a cell array, and `cellIndex`. Each cell has a string and a hash. | Writes the strings in row-major order using `columnCount * row + column`. The export loop omits hashes and the separate index. |
+
+The string-table exporter writes literal commas between cell strings and a newline after each row. Its loop does not escape cell content, so commas or line breaks in a value can make the text ambiguous. [String-table exporter](https://github.com/rheard/The-Tesseract-on-Xbox-360-for-Black-Ops-2/blob/master/db_registry.c)
+
 ## GSC and asset source index
 
 The public Managed Code List records script-level function names. For local scripts, it identifies the following math and vector groups. These are script entry points rather than native function addresses. [Managed Code List](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/763318-gsc-managed-code-list-7.html)
