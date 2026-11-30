@@ -108,6 +108,27 @@ Reported by SC58.
 | Text position | `0x00729418`, `0x00729318` |
 | Menu text | `0x00577570` |
 
+## HUD element layout in 1.14
+
+iMCSx's pinned July 2013 release reports a stride of `0xB4` between PS3 HUD elements. The offsets below come from the public `HudStruct` declaration and are relative to one HUD entry. They preserve the author's labels, including the ordering of the X and Y fields. The author describes the alignment work as incomplete. [Pinned HUD Elements and Stats thread](https://nextgenupdate.com/forums/modern-warfare-2-mods-patches-tutorials/672537-release-hud-elements-stats-all-clients-114a.html)
+
+| Field | Offset |
+| --- | --- |
+| Y position | `0x04` |
+| X position | `0x08` |
+| Font size | `0x14` |
+| Font | `0x28` |
+| Relative alignment | `0x2C` |
+| Alignment | `0x30` |
+| Color | `0x34` |
+| Height | `0x44` |
+| Width | `0x48` |
+| Shader | `0x4C` |
+| Text | `0x84` |
+| Glow color | `0x8C` |
+| Flags | `0xA4` |
+| Client index | `0xA8` |
+
 ## Playlists
 
 SC58 lists these addresses in the Global Thermonuclear War section. The associated filename identifies version 1.14 for that example.

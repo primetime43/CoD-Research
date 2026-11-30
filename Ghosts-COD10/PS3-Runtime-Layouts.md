@@ -11,6 +11,8 @@ For these two examples, an entry's address is the reported base plus the zero-ba
 | Player state or client | `0x00F44980` | `0x3700` |
 | `G_Entity` | `0x00E04980` | `0x280` |
 
+Mango_Knife's larger 1.14 thread also reports a client interval of `0x3700` and an entity interval of `0x280`. This provides another source for the stride distinction. The same thread's function table lists `CL_GetKeyBindingInternal` at `0x0018B56C` and `ClientEndFrame` at `0x00229EB0` for the 1.14 context. [1.14 address thread](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/711738-call-duty-ghosts-addresses-thread-114a-28.html)
+
 ## Fields reported in both threads
 
 Offsets are measured from the start of a single array entry. The 1.14 source calls entity offset `0x1A8` an Int32 health field. The 1.16 collection labels its example at the same offset by its gameplay effect.

@@ -24,6 +24,26 @@ S63's December 2016 collection groups function addresses, client data, and stats
 
 The posted signatures describe `Dvar_GetInt` as taking a hash, `Dvar_GetBool` as taking a `dvar_t` pointer, and `FindVariable` as taking a script instance followed by a parent ID and name identifier. These are distinct interfaces in the source. [Published signatures](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/935507-black-ops-2-offsets-addresses-collection-119updating.html)
 
+### Additional 1.19 runtime tables
+
+Jewels and Natsu report separate `playerState` and server `client_s` arrays. Their thread also lists `G_AddEvent` at `0x002797B0` and the global HUD element location at `0x015DDB00`, matching the two values in S63's collection. That agreement provides a cross-reference between community posts. [Jewels and Natsu's 1.19 reference](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/784570-119-official-offset-thread-jewels-natsu-11.html)
+
+| Array | Reported base | Entry stride |
+| --- | --- | --- |
+| `playerState` | `0x01780F28` | `0x5808` |
+| Server `client_s` | `0x01BB6600` | `0x4E180` |
+| `G_Entity` | `0x016B9F20` | Unspecified in this listing |
+
+| `playerState` field | Offset from entry start |
+| --- | --- |
+| Origin | `0x28` |
+| Health | `0x18` |
+| In-game name | `0x5544` |
+| Clan tag | `0x55B0` |
+| Team | `0x5507` |
+| Alive field | `0x55D0` |
+| Angles | `0x56BC` |
+
 ## PS3 compiled GSC in title update 1.02
 
 BuC-ShoTz identified precompiled scripts in a PS3 `patch_mp.ff` and credited aerosol94 for a proposed header. The example is `common_scripts/utility.gsc`. The proposed magic is `80 47 53 43 0D 0A 00 06`. The posted layout then describes a tentative hash, program section offsets and lengths, a script-name offset, and string counts. Those field names were reverse-engineering hypotheses. The post specifically limits the observation to PS3. [Black Ops 2 GSC Info](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/603929-black-ops-2-gsc-info.html)
@@ -31,5 +51,14 @@ BuC-ShoTz identified precompiled scripts in a PS3 `patch_mp.ff` and credited aer
 The public hex view shows the script path as a null-terminated string starting at `0x0027A920` in the displayed view. The excerpt does not establish that coordinate as a raw offset in a compressed FastFile. The separate example script download requires sign-in. See [FastFiles](FastFiles.md) for the existing platform references.
 
 ## GSC and asset source index
+
+The public Managed Code List records script-level function names. For local scripts, it identifies the following math and vector groups. These are script entry points rather than native function addresses. [Managed Code List](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/763318-gsc-managed-code-list-7.html)
+
+| Purpose | Examples |
+| --- | --- |
+| Random integers and floats | `randomint`, `randomfloat`, `randomintrange`, `randomfloatrange` |
+| Point distances | `distance`, `distance2D`, `distanceSquared`, `distance2DSquared` |
+| Vector magnitude | `length`, `lengthSquared` |
+| Vector operations | `vectordot`, `vectorcross`, `vectornormalize` |
 
 EternalHabit's index identifies multiplayer and Zombies references for engine methods, script inventories, effects, models, weapons, DVars, and sound names. Sign-in is required to see the individual links. Their availability and contents still need to be checked. [GSC Resources](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/916615-gsc-resources.html)

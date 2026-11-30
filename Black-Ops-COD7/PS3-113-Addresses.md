@@ -20,6 +20,8 @@ iNDMx's June 24, 2014 collection lists locations for multiplayer and Zombies sep
 | `R_AddCmdDrawText` | `0x007538E8` |
 | `R_AddCmdDrawTextWithPopInEffects` | `0x00753B78` |
 
+A second 1.13 multiplayer collection uses the same client base and stride in its position-reading example. It reads a three-component float vector at client-relative `0x24`, `0x28`, and `0x2C`. The post also lists `0x012AB290` as a multiplayer entity-array location. Keep that separate from the client array at `0x013950C8`. [Updated multiplayer collection](https://nextgenupdate.com/forums/black-ops-mods-patches-tutorials/785751-113-black-ops-1-multiplayer-offsetsaddresses-scripts-etc-collection-updated-2.html)
+
 ## Zombies
 
 The Zombies table gives a per-client stride of `0x1D30`. The in-game fields below are addresses as printed in the post.
