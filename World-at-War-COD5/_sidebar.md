@@ -1,6 +1,7 @@
 - [< All Games](../)
 - [Home](/)
 - [Zombies Map Identifiers](Zombies-Map-Identifiers.md)
+- [Weapon Identifiers](Weapon-Identifiers.md)
 
 - **FastFiles**
   - [Overview](FastFiles/FastFiles.md)

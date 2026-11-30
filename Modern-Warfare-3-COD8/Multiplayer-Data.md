@@ -21,26 +21,40 @@ DesiqnzHD's February 2015 post lists 12 playlist locations and 16 map records. T
 
 The listed playlist positions fall on `0x17C`-byte intervals when sorted by address. The jump between Capture the Flag and Team Defender spans two intervals. The intervening slot is unidentified in the post.
 
-| Map | Map location | Preview | Description |
-| --- | --- | --- | --- |
-| Seatown | `0x01810735` | `0x018109E5` | `0x01810A6E` |
-| Dome | `0x018111AD` | `0x0181145D` | `0x018114E6` |
-| Arkaden | `0x01811C25` | `0x01811ED5` | `0x01811F5E` |
-| Bakaara | `0x0181269D` | `0x0181294D` | `0x018129D6` |
-| Resistance | `0x01813115` | `0x018133C5` | `0x0181344E` |
-| Downturn | `0x01813B8D` | `0x01813E3D` | `0x01813EC6` |
-| Bootleg | `0x01814605` | `0x018148B5` | `0x0181493E` |
-| Carbon | `0x0181507D` | `0x0181532D` | `0x018153B6` |
-| Hardhat | `0x01815AF5` | `0x01815DA5` | `0x01815E2E` |
-| Lockdown | `0x0181656D` | `0x0181681D` | `0x018168A6` |
-| Village | `0x01816FE5` | `0x01817295` | `0x0181731E` |
-| Fallen | `0x01817A5D` | `0x01817D0D` | `0x01817D96` |
-| Outpost | `0x018184D5` | `0x01818785` | `0x0181880E` |
-| Interchange | `0x01818F4D` | `0x018191FD` | `0x01819286` |
-| Underground | `0x018199C5` | `0x01819C75` | `0x01819CFE` |
-| Mission | `0x0181A43D` | `0x0181A6ED` | `0x0181A776` |
+The map IDs come from a February 2012 transcription of `mp/basemaps.arena`. That listing also associates each map with localized `longname` and `description` keys, a `mapimage` preview asset, and a `gametype` list. For example, Arkaden uses `MPUI_ARKADEN` and `preview_mp_plaza2`. The arena listing supplies the names alongside the separately reported 1.24 addresses. [MW3 arena transcription](https://nextgenupdate.com/forums/call-duty-modern-warfare-3/521322-first-mw3-gsc-found-mpbasemapsarena.html)
+
+| Map | Internal map ID | Map location | Preview | Description |
+| --- | --- | --- | --- | --- |
+| Seatown | `mp_seatown` | `0x01810735` | `0x018109E5` | `0x01810A6E` |
+| Dome | `mp_dome` | `0x018111AD` | `0x0181145D` | `0x018114E6` |
+| Arkaden | `mp_plaza2` | `0x01811C25` | `0x01811ED5` | `0x01811F5E` |
+| Bakaara | `mp_mogadishu` | `0x0181269D` | `0x0181294D` | `0x018129D6` |
+| Resistance | `mp_paris` | `0x01813115` | `0x018133C5` | `0x0181344E` |
+| Downturn | `mp_exchange` | `0x01813B8D` | `0x01813E3D` | `0x01813EC6` |
+| Bootleg | `mp_bootleg` | `0x01814605` | `0x018148B5` | `0x0181493E` |
+| Carbon | `mp_carbon` | `0x0181507D` | `0x0181532D` | `0x018153B6` |
+| Hardhat | `mp_hardhat` | `0x01815AF5` | `0x01815DA5` | `0x01815E2E` |
+| Lockdown | `mp_alpha` | `0x0181656D` | `0x0181681D` | `0x018168A6` |
+| Village | `mp_village` | `0x01816FE5` | `0x01817295` | `0x0181731E` |
+| Fallen | `mp_lambeth` | `0x01817A5D` | `0x01817D0D` | `0x01817D96` |
+| Outpost | `mp_radar` | `0x018184D5` | `0x01818785` | `0x0181880E` |
+| Interchange | `mp_interchange` | `0x01818F4D` | `0x018191FD` | `0x01819286` |
+| Underground | `mp_underground` | `0x018199C5` | `0x01819C75` | `0x01819CFE` |
+| Mission | `mp_bravo` | `0x0181A43D` | `0x0181A6ED` | `0x0181A776` |
 
 Within the reported series, the map locations are `0xA78` bytes apart. Relative to each map location, the preview is at `+0x2B0` and the description at `+0x339`. These distances are derived from the listed addresses.
+
+## Per-map model identifiers
+
+A separate community inventory groups model asset names by map. These samples show the spelling used in the inventory. The lists describe asset names and leave placement and build coverage unspecified. [All Models for MW3 Multiplayer (By Map)](https://nextgenupdate.com/forums/modern-warfare-3-mods-patches-tutorials/688443-all-models-mw3-multiplayer-map-1.html)
+
+| Map ID | Example model asset names |
+| --- | --- |
+| `mp_dome` | `accessories_windsock_large`, `oil_pump_jack01`, `machinery_windmill` |
+| `mp_exchange` | `berlin_traffic_signal_2x_01_green_on`, `vehicle_taxi_yellow_destructible_dusty`, `prop_photocopier_destructible_02` |
+| `mp_hardhat` | `machinery_generator` |
+
+The inventory includes `com_bomb_objective` and `com_laptop_2_open` under all three map IDs above.
 
 ## Early multiplayer GSC inventory
 
