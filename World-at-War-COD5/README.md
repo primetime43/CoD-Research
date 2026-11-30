@@ -19,7 +19,6 @@ Documentation covers platform-specific differences where applicable:
 Documentation on the FastFile (.ff) archive format and Zone files.
 
 - [FastFiles.md](FastFiles/FastFiles.md) - FastFile compression/decompression format
-- [PS3 FastFile and Memory Research](FastFiles/PS3-Community-Research.md) - French FastFile case study and client layout observations
 - [Zone.md](FastFiles/Zone.md) - Zone file structure (header, asset pool, memory pointers)
 - [AssetTypes.md](FastFiles/AssetTypes.md) - Asset type IDs for WaW/CoD4/MW2 (platform-specific)
 

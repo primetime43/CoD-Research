@@ -1,6 +1,5 @@
 - [< All Games](../)
 - [Home](/)
-- [PS3 FastFile and Memory Research](FastFiles/PS3-Community-Research.md)
 
 - **FastFiles**
   - [Overview](FastFiles/FastFiles.md)

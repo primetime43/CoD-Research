@@ -40,3 +40,7 @@ Size - 0x3C?? // I guess 0x3C6C
 ```
 
 </details>
+
+## Client name and clan tag
+
+A separate PS3 collection reports the in-game name at `0x011C0C14` and the clan tag at `0x011C0C50`. The post lists `0x3BEC` and `0x3C6C` as possible client strides, with no build identified for either value. [NextGenUpdate PS3 offsets thread](https://nextgenupdate.com/forums/world-at-war-mods-patches-tutorials/853522-call-duty-world-war-offsets-addresses-scripts-ect-2.html)

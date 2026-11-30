@@ -48,7 +48,9 @@ Jewels and Natsu report separate `playerState` and server `client_s` arrays. The
 
 BuC-ShoTz identified precompiled scripts in a PS3 `patch_mp.ff` and credited aerosol94 for a proposed header. The example is `common_scripts/utility.gsc`. The proposed magic is `80 47 53 43 0D 0A 00 06`. The posted layout then describes a tentative hash, program section offsets and lengths, a script-name offset, and string counts. Those field names were reverse-engineering hypotheses. The post specifically limits the observation to PS3. [Black Ops 2 GSC Info](https://nextgenupdate.com/forums/black-ops-2-mods-cheats-guides/603929-black-ops-2-gsc-info.html)
 
-The public hex view shows the script path as a null-terminated string starting at `0x0027A920` in the displayed view. The excerpt does not establish that coordinate as a raw offset in a compressed FastFile. The separate example script download requires sign-in. See [FastFiles](FastFiles.md) for the existing platform references.
+The example script download requires sign-in. See [FastFiles](FastFiles.md) for the existing platform references.
+
+xensik's gsc-tool describes T6 compiled scripts as a single script-object buffer. Its filename convention uses `.gsc` for server scripts and `.csc` for client scripts. Its compiler and decompiler support T6 on PC, PS3, Xbox 360, and Wii U. This gives a public implementation to compare with the 2012 header proposal for a matching game sample. [gsc-tool formats and supported platforms](https://github.com/xensik/gsc-tool#file-format)
 
 ## GSC and asset source index
 

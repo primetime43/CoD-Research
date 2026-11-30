@@ -1,6 +1,5 @@
 - [< All Games](../)
 - [Home](/)
-- [PS3 Patch FastFile Research](FastFiles/PS3-Patch-Research.md)
 
 - **FastFiles**
   - [Overview](FastFiles/FastFiles.md)
