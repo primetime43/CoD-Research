@@ -22,6 +22,12 @@ Documentation on the FastFile (.ff) archive format and Zone files.
 - [Zone.md](FastFiles/Zone.md) - Zone file structure (header, asset pool, raw files, footer)
 - [AssetTypes.md](FastFiles/AssetTypes.md) - Complete asset type IDs for all platforms
 
+### PS3
+
+- [Function addresses](PS3/Function-Addresses.md) - The 528-entry NextGenUpdate engine function list
+- [Memory offsets](PS3/Memory-Offsets.md) - Client and entity layouts, stats, playlists, and brushmodels
+- [Multiplayer map names](PS3/Multiplayer-Map-Names.md) - Map-name fragments used by the NextGenUpdate collection's PS3 lookup
+
 ### Key MW2 Differences from CoD4/WaW
 
 | Feature | CoD4/WaW | MW2 |
