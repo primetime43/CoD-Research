@@ -2,6 +2,7 @@
 - [Home](/)
 - [PS3 1.13 Addresses](PS3-113-Addresses.md)
 - [Xbox 360 DVar Dump](Xbox-360-DVars.md)
+- [Xbox 360 TU11 Multiplayer Materials](Xbox-360-TU11-Materials.md)
 - [GSC Builtins and PS3 Zombies SDK](GSC-References.md)
 - [Zombies Map Identifiers](Zombies-Map-Identifiers.md)
 - [Zombies Weapon Identifiers](Zombies-Weapon-Identifiers.md)

@@ -16,7 +16,7 @@ Wii U, and PC variants use shifted asset type IDs and have not been tested.
 ## Directory
 
 - [PS3 Runtime Layouts](PS3-Runtime-Layouts.md) - Client and entity observations from title updates 1.14 and 1.16
-- [Xbox 360 Engine Addresses](Xbox-360-Engine-Addresses.md) - TU10 and TU17 model, entity, and HUD symbols
+- [Xbox 360 Engine Addresses](Xbox-360-Engine-Addresses.md) - TU10 and TU17 symbols, including a separate TU17 campaign table
 
 ### FastFiles
 Documentation on the IW6 FastFile (.ff) signed container format and Zone files.
