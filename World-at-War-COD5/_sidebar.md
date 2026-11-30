@@ -1,4 +1,4 @@
-- [< All Games](../)
+- <a href="../">&lt; All Games</a>
 - [Home](/)
 - [Zombies Map Identifiers](Zombies-Map-Identifiers.md)
 - [Multiplayer Map Identifiers](Multiplayer-Map-Identifiers.md)

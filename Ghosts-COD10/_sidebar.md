@@ -1,4 +1,4 @@
-- [< All Games](../)
+- <a href="../">&lt; All Games</a>
 - [Home](/)
 - [PS3 Runtime Layouts](PS3-Runtime-Layouts.md)
 - [Xbox 360 Engine Addresses](Xbox-360-Engine-Addresses.md)

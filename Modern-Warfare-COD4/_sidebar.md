@@ -1,4 +1,4 @@
-- [< All Games](../)
+- <a href="../">&lt; All Games</a>
 - [Home](/)
 - [Console Command Names](Console-References.md)
 - [Multiplayer Map and Game-Type Identifiers](Multiplayer-Identifiers.md)

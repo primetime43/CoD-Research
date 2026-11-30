@@ -1,4 +1,4 @@
-- [< All Games](../)
+- <a href="../">&lt; All Games</a>
 - [Home](/)
 - [PS3 1.13 Addresses](PS3-113-Addresses.md)
 - [Xbox 360 DVar Dump](Xbox-360-DVars.md)

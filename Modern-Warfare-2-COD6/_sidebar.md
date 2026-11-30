@@ -1,4 +1,4 @@
-- [< All Games](../)
+- <a href="../">&lt; All Games</a>
 - [Home](/)
 
 - **FastFiles**
