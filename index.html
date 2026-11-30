@@ -7,41 +7,47 @@
   <meta name="description" content="Call of Duty Research Documentation">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css">
+  <link rel="stylesheet" href="assets/game-palettes.css">
   <style>
     :root {
-      --theme-color: #ff6600;
+      --theme-color: #ff9853;
     }
     .game-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: 16px;
       padding: 20px 0;
     }
     .game-card {
-      background: #1e1e1e;
-      border: 1px solid #333;
+      background: linear-gradient(135deg, var(--game-surface), var(--game-sidebar));
+      border: 1px solid var(--game-trim);
+      border-top: 3px solid var(--game-accent);
       border-radius: 8px;
-      padding: 20px;
-      text-align: center;
-      transition: transform 0.2s, border-color 0.2s;
     }
-    .game-card:hover {
-      transform: translateY(-5px);
-      border-color: #ff6600;
+    .game-card:hover,
+    .game-card:focus-within {
+      border-color: var(--game-accent);
     }
-    .game-card h3 {
-      margin: 0 0 10px 0;
-      color: #ff6600;
+    .markdown-section .game-card h3 {
+      margin: 0 0 0.35rem;
+      color: var(--game-accent);
     }
-    .game-card p {
+    .markdown-section .game-card p {
       margin: 0;
-      color: #aaa;
-      font-size: 14px;
+      color: #d5d5d5;
+      font-size: 0.9375rem;
     }
-    .game-card a {
+    .markdown-section .game-card a {
       text-decoration: none;
       color: inherit;
       display: block;
+      height: 100%;
+      padding: 1.25rem;
+    }
+    .game-card a:focus-visible {
+      outline: 2px solid var(--game-accent);
+      outline-offset: 3px;
+      border-radius: 6px;
     }
   </style>
 </head>

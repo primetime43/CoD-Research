@@ -1,0 +1,62 @@
+.theme-cod4 {
+  --game-accent: #b7d66d;
+  --game-highlight: #e1f2ae;
+  --game-trim: #657b39;
+  --game-background: #161b13;
+  --game-sidebar: #10150e;
+  --game-surface: #222b1b;
+}
+
+.theme-waw {
+  --game-accent: #ddc18d;
+  --game-highlight: #f5dfb7;
+  --game-trim: #986047;
+  --game-background: #1c1914;
+  --game-sidebar: #15120f;
+  --game-surface: #2b241b;
+}
+
+.theme-mw2 {
+  --game-accent: #ded0a0;
+  --game-highlight: #f6ebc9;
+  --game-trim: #849367;
+  --game-background: #1a1d16;
+  --game-sidebar: #13160f;
+  --game-surface: #292e21;
+}
+
+.theme-bo1 {
+  --game-accent: #dcb087;
+  --game-highlight: #f6ddc3;
+  --game-trim: #885744;
+  --game-background: #191717;
+  --game-sidebar: #111010;
+  --game-surface: #2b2321;
+}
+
+.theme-mw3 {
+  --game-accent: #c5f478;
+  --game-highlight: #e8ffc2;
+  --game-trim: #638f3e;
+  --game-background: #141a16;
+  --game-sidebar: #0e140f;
+  --game-surface: #1d2b21;
+}
+
+.theme-bo2 {
+  --game-accent: #ff9853;
+  --game-highlight: #ffd1aa;
+  --game-trim: #bd522c;
+  --game-background: #181619;
+  --game-sidebar: #100f12;
+  --game-surface: #2d2226;
+}
+
+.theme-ghosts {
+  --game-accent: #c4d3d9;
+  --game-highlight: #f1f7f8;
+  --game-trim: #637f90;
+  --game-background: #161b20;
+  --game-sidebar: #0e1317;
+  --game-surface: #222c34;
+}
