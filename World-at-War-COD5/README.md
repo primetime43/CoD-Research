@@ -58,6 +58,7 @@ custom-server implementation.
 
 ### Other
 - [Ultimate_WaW_DVAR_List.md](Ultimate_WaW_DVAR_List.md) - Comprehensive list of DVars
+- [Zombies Map Identifiers](Zombies-Map-Identifiers.md) - Internal map names used by scripts and server rotations
 
 ## External References
 

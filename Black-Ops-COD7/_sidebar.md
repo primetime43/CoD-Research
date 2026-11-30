@@ -2,6 +2,7 @@
 - [Home](/)
 - [PS3 1.13 Addresses](PS3-113-Addresses.md)
 - [GSC Builtins and PS3 Zombies SDK](GSC-References.md)
+- [Zombies Map Identifiers](Zombies-Map-Identifiers.md)
 
 - **Black Ops Research**
   - [Notes](Notes.md)
