@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | CoD Research</title>
+  <script>
+    const gameDirectories = new Set([
+      'Modern-Warfare-COD4',
+      'World-at-War-COD5',
+      'Modern-Warfare-2-COD6',
+      'Black-Ops-COD7',
+      'Modern-Warfare-3-COD8',
+      'Black-Ops-II-COD9',
+      'Ghosts-COD10'
+    ]);
+    const { pathname, search, hash } = window.location;
+    const nestedGame = pathname.match(/^(\/(?:CoD-Research\/)?)([^/]+)\/([^/]+)\/?$/);
+
+    // The old game selector resolved sibling wiki links inside the current game.
+    if (nestedGame) {
+      const [, siteRoot, currentGame, targetGame] = nestedGame;
+      if (gameDirectories.has(currentGame) && gameDirectories.has(targetGame)) {
+        window.location.replace(`${siteRoot}${targetGame}/${search}${hash}`);
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p><a href="/CoD-Research/">Return to CoD Research</a></p>
+  </main>
+</body>
+</html>
