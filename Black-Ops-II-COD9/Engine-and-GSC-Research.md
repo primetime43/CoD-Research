@@ -63,4 +63,20 @@ The public Managed Code List records script-level function names. For local scri
 | Vector magnitude | `length`, `lengthSquared` |
 | Vector operations | `vectordot`, `vectorcross`, `vectornormalize` |
 
+### Client field builtins
+
+The PS3 registration list in the same thread separates server GSC and client CSC. It lists read and write builtins on the GSC side for three field scopes. The listed CSC subset includes the corresponding readers and a callback setup builtin. The list records registered names and leaves their signatures unspecified. [Managed Code List](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/763318-gsc-managed-code-list-7.html)
+
+| Scope | GSC reader | GSC writer | CSC reader |
+| --- | --- | --- | --- |
+| General | `codegetclientfield` | `codesetclientfield` | `codegetclientfield` |
+| Player state | `codegetplayerstateclientfield` | `codesetplayerstateclientfield` | `codegetplayerstateclientfield` |
+| World | `codegetworldclientfield` | `codesetworldclientfield` | `codegetworldclientfield` |
+
+Both lists include `registerclientfield` and `getclientfieldversion`. The CSC list also includes `setupclientfieldcodecallbacks` and `getserverhighestclientfieldversion`. [PS3 registration lists](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/763318-gsc-managed-code-list-7.html)
+
+The decompiled Zombies mystery-box script provides a concrete example. It registers `magicbox_glow` under `zbarrier`, with version `1000`, a one-bit field, and type `int`. The same script registers `zbarrier_show_sounds` and `zbarrier_leave_sounds` with version `9000`, also as one-bit integers. These values describe the three entries in that script. [Plutonium T6 script archive](https://github.com/plutoniummod/t6-scripts/blob/main/ZM/Core/maps/mp/zombies/_zm_magicbox.gsc)
+
+### Additional asset leads
+
 EternalHabit's index identifies multiplayer and Zombies references for engine methods, script inventories, effects, models, weapons, DVars, and sound names. Sign-in is required to see the individual links. Their availability and contents still need to be checked. [GSC Resources](https://nextgenupdate.com/forums/black-ops-2-gsc-mods-scripts/916615-gsc-resources.html)

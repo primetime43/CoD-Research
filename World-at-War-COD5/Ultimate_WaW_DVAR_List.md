@@ -2,6 +2,23 @@ Credits: https://www.thetechgame.com/Archives/t=3520623/ultimate-world-at-war-dv
 
 # Ultimate World at War DVAR List
 
+### Typed runtime dump
+
+Red-EyeX32's 2014 DVar editor thread links a text dump that records a runtime address, name, type, captured value, and description for each entry. Version 1.1.0.0 of the tool corrected its string-value reading and changed the export formatting. The dump is a separate source from the community DVar list below. Its exact title update and executable are unspecified. [DVar editor release](https://nextgenupdate.com/forums/world-at-war-mods-patches-tutorials/728402-release-red-eyex32-world-war-dvar-editor-2.html) · [Typed DVar dump](https://pastebin.com/vmrbw6Kg)
+
+| DVar | Reported address | Exported type | Captured value |
+| --- | --- | --- | --- |
+| `r_dof_enable` | `0x0275EC94` | `DVAR_TYPE_BOOL` | `False` |
+| `playlist_population` | `0x02764108` | `DVAR_TYPE_STRING` | `112/209 in Playlists` |
+| `snd_distanceLpf` | `0x027616FC` | `DVAR_TYPE_FLOAT` | `-30` |
+| `cg_ScoresPing_LowColor` | `0x02754350` | `DVAR_TYPE_COLOR` | `0 191 0 255` |
+| `sc_offscreenCasterLodScale` | `0x0275DC0C` | `DVAR_TYPE_FLOAT` | `20` |
+| `waypointDistScaleSmallest` | `0x02754E18` | `DVAR_TYPE_FLOAT` | `0.8` |
+| `scr_hardpoint_allowradar` | `0x0276421C` | `DVAR_TYPE_STRING` | `1` |
+| `r_reviveFX_motionblurWeight` | `0x0275FD1C` | `DVAR_TYPE_FLOAT` | `0.4` |
+
+The capture includes live strings such as `playlist_population` and a value that looks numeric but is exported as a string for `scr_hardpoint_allowradar`. Use the exported type when interpreting a reported value. Defaults and address stability require confirmation against a matching executable.
+
 ### Basic Colors
 
 - `^0` - Black

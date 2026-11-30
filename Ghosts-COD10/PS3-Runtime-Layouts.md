@@ -41,6 +41,26 @@ The 1.14 post lists four-byte accesses. The 1.16 examples use two bytes at an of
 | Lethal ammo | `0x538` | `0x53A` |
 | Tactical ammo | `0x548` | `0x54A` |
 
+## Selected 1.14 HUD and entity symbols
+
+Mango_Knife's 1.14 collection lists these symbols in its general address table. The thread also has a separate single-player section with other values. [Ghosts 1.14 address thread](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/711738-call-duty-ghosts-addresses-thread-114a.html)
+
+| Symbol or source label | Address |
+| --- | --- |
+| HUD element pool (`ELEM`) | `0x00D87D88` |
+| `G_LocalizedStringIndex` | `0x00034438` |
+| `SetClientViewAngles` | `0x002313F0` |
+| `SV_LinkEntity` | `0x0032BF40` |
+| `SV_UnlinkEntity` | `0x0032BEC0` |
+| `SV_SetBrushModel` | `0x004CF2BC` |
+| `SP_Script_Model` | `0x002861C0` |
+| `G_Spawn` | `0x00290908` |
+| `G_SetModel` | `0x0028F4FC` |
+
+The reported `SetClientViewAngles` address moved by `0x60` between the 1.14 and 1.16 tables, while the client and entity bases listed above stayed the same in the two reports.
+
+An older 1.07 community library names HUD helpers for movement, fading, font-scale changes, typewriter effects, and glow. Its public post supplies helper names such as `MoveOverTime`, `ChangeFontScaleOverTime`, and `SetGlowText`. The library and examples require sign-in. [Ghosts Multi-Use Library 1.07](https://nextgenupdate.com/forums/ghosts-mods-cheats-glitches/716658-release-ghosts-multi-use-library-107a-3.html)
+
 ## Selected 1.16 symbols
 
 | Symbol | Address |
